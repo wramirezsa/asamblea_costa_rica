@@ -1,10 +1,10 @@
 {
-  "generado": "2026-11-30T18:01:04+00:00",
+  "generado": "2026-12-02T18:01:18+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
     "total": 1638,
-    "ultima_actualizacion": "2026-11-27T16:30:11Z",
+    "ultima_actualizacion": "2026-12-02T16:09:48Z",
     "por_anio": {
       "2017": 7,
       "2018": 253,
