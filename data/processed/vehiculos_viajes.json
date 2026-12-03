@@ -1,6 +1,6 @@
 {
  "_fuente": "https://www.asamblea.go.cr/pa/datosabiertos/SitePages/Inicio.aspx",
- "_extraido": "2026-12-02T18:01:26+00:00",
+ "_extraido": "2026-12-03T18:02:23+00:00",
  "periodo_desde": "2026-05",
  "vehiculos": {
   "2026-05": {
@@ -66,6 +66,14 @@
    "filas_de_diputaciones": 33,
    "costo_no_cuadra": 0,
    "no_atribuibles": []
+  },
+  "2026-11": {
+   "_fuente": "https://www.asamblea.go.cr/pa/datosabiertos/Documentos%20compartidos/UsoVehiculos/2026-11-2018-05-Uso_Transporte.xlsx",
+   "publicado": "2026-12-02",
+   "filas": 115,
+   "filas_de_diputaciones": 35,
+   "costo_no_cuadra": 0,
+   "no_atribuibles": []
   }
  },
  "viajes": {
@@ -110,6 +118,42 @@
  "por_diputacion": {
   "nayuribe-guadamuz-rosales": {
    "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-19",
+     "boleta": 261598,
+     "destino": "GUANACASTE Y SUS CANTONES",
+     "km": 676.0,
+     "costo": 58919.07000000001,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.NAYURIBE GUADAMUZ ROSALES"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-06",
+     "boleta": 261522,
+     "destino": "GUANACASTE Y SUS CANTONES",
+     "km": 753.0,
+     "costo": 56050.96000000001,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.NAYURIBE GUADAMUZ ROSALES"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-04",
+     "boleta": 261538,
+     "destino": "CURRIDABAT",
+     "km": 12.0,
+     "costo": 1491.6923076923078,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.NAYURIBE GUADAMUZ ROSALES"
+    },
     {
      "mes": "2026-10",
      "fecha": "2026-10-30",
@@ -259,6 +303,18 @@
   },
   "salvador-padilla-villanueva": {
    "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-29",
+     "boleta": 261662,
+     "destino": "TURRIALBA",
+     "km": 139.0,
+     "costo": 21296.73,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.SALVADOR PADILLA VILLANUEVA"
+    },
     {
      "mes": "2026-10",
      "fecha": "2026-10-31",
@@ -574,6 +630,30 @@
   },
   "kattia-maria-ulate-alvarado": {
    "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-26",
+     "boleta": 261642,
+     "destino": "AEROPUERTO",
+     "km": 41.0,
+     "costo": 5090.307692307692,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.KATTIA MARIA ULATE ALVARADO"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-12",
+     "boleta": 261553,
+     "destino": "SAN JOSÉ",
+     "km": 9.0,
+     "costo": 1117.3846153846152,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.KATTIA MARIA ULATE ALVARADO"
+    },
     {
      "mes": "2026-10",
      "fecha": "2026-10-29",
@@ -1018,6 +1098,42 @@
   "maria-isabel-camareno-camareno": {
    "vehiculos": [
     {
+     "mes": "2026-11",
+     "fecha": "2026-11-17",
+     "boleta": 261611,
+     "destino": "SABANA",
+     "km": 20.0,
+     "costo": 2483.0769230769233,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.MARIA ISABEL CAMARENO CAMARENO"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-16",
+     "boleta": 261595,
+     "destino": "SAN JOSÉ",
+     "km": 9.0,
+     "costo": 1117.3846153846152,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.MARIA ISABEL CAMARENO CAMARENO"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-06",
+     "boleta": 261536,
+     "destino": "ESPARZA SAN RAMON",
+     "km": 237.0,
+     "costo": 29460.923076923074,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.MARIA ISABEL CAMARENO CAMARENO"
+    },
+    {
      "mes": "2026-09",
      "fecha": "2026-09-29",
      "boleta": 261318,
@@ -1326,6 +1442,18 @@
   "stephan-brunner-neibig": {
    "vehiculos": [
     {
+     "mes": "2026-11",
+     "fecha": "2026-11-20",
+     "boleta": 261600,
+     "destino": "ALAJUELA Y SUS CANTONES",
+     "km": 311.0,
+     "costo": 34309.605,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.STEPHAN BRUNNER NEIBIG"
+    },
+    {
      "mes": "2026-10",
      "fecha": "2026-10-30",
      "boleta": 261472,
@@ -1403,6 +1531,30 @@
   "wilson-alfredo-jimenez-cordero": {
    "vehiculos": [
     {
+     "mes": "2026-11",
+     "fecha": "2026-11-27",
+     "boleta": 261636,
+     "destino": "SAN CARLOS /FORTUNA",
+     "km": 389.0,
+     "costo": 50469.78,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.WILSON ALFREDO JIMENEZ CORDERO"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-12",
+     "boleta": 261563,
+     "destino": "ALAJUELA Y SUS CANTONES",
+     "km": 472.0,
+     "costo": 42908.19,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.WILSON ALFREDO JIMENEZ CORDERO"
+    },
+    {
      "mes": "2026-10",
      "fecha": "2026-10-29",
      "boleta": 261498,
@@ -1474,6 +1626,18 @@
   },
   "claudia-dobles-camargo": {
    "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-19",
+     "boleta": 261604,
+     "destino": "SAN JOSÉ",
+     "km": 13.0,
+     "costo": 1614.0,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.CLAUDIA DOBLES CAMARGO"
+    },
     {
      "mes": "2026-10",
      "fecha": "2026-10-16",
@@ -1571,6 +1735,18 @@
   "grethel-maria-avila-vargas": {
    "vehiculos": [
     {
+     "mes": "2026-11",
+     "fecha": "2026-11-27",
+     "boleta": 261635,
+     "destino": "SAN CARLOS",
+     "km": 387.0,
+     "costo": 37767.6,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.GRETHEL MARIA AVILA VARGAS"
+    },
+    {
      "mes": "2026-08",
      "fecha": "2026-08-19",
      "boleta": 261116,
@@ -1652,6 +1828,42 @@
   },
   "royner-g-mora-ruiz": {
    "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-20",
+     "boleta": 261606,
+     "destino": "PUNTARENAS",
+     "km": 232.0,
+     "costo": 19368.0,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.ROYNER MORA RUIZ"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-19",
+     "boleta": 261615,
+     "destino": "SAN PEDRO",
+     "km": 17.0,
+     "costo": 2110.6153846153848,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP. ROYNER MORA RUIZ"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-05",
+     "boleta": 261524,
+     "destino": "ZONA SUR",
+     "km": 577.0,
+     "costo": 51413.04,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.ROYNER MORA RUIZ"
+    },
     {
      "mes": "2026-10",
      "fecha": "2026-10-29",
@@ -1826,6 +2038,18 @@
   "sigrid-segura-artavia": {
    "vehiculos": [
     {
+     "mes": "2026-11",
+     "fecha": "2026-11-07",
+     "boleta": 261530,
+     "destino": "PUNTARENAS",
+     "km": 435.0,
+     "costo": 38913.28,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.SIGRID VIOLETA SEGURA ARTAVIA"
+    },
+    {
      "mes": "2026-10",
      "fecha": "2026-10-30",
      "boleta": 261485,
@@ -1931,6 +2155,30 @@
   },
   "zaira-murillo-marin": {
    "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-27",
+     "boleta": 261639,
+     "destino": "ALAJUELA Y SUS CANTONES",
+     "km": 234.0,
+     "costo": 24169.649999999998,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.ZAIRA MURILLO MARIN"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-06",
+     "boleta": 261533,
+     "destino": "ALAJUELA Y SUS CANTONES",
+     "km": 220.0,
+     "costo": 24757.12,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.ZAIRA MURILLO MARIN"
+    },
     {
      "mes": "2026-10",
      "fecha": "2026-10-30",
@@ -2045,6 +2293,18 @@
   "marta-eugenia-esquivel-rodriguez": {
    "vehiculos": [
     {
+     "mes": "2026-11",
+     "fecha": "2026-11-24",
+     "boleta": 261640,
+     "destino": "SAN JOSÉ",
+     "km": 11.0,
+     "costo": 1365.6923076923076,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "SERVICIO CORTO",
+     "departamento_en_fuente": "DIP.MARTA EUGENIA ESQUIVEL RODRIGUEZ"
+    },
+    {
      "mes": "2026-10",
      "fecha": "2026-10-26",
      "boleta": 261466,
@@ -2087,6 +2347,66 @@
     }
    ],
    "viajes": []
+  },
+  "osvaldo-artavia-carballo": {
+   "vehiculos": [
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-27",
+     "boleta": 261654,
+     "destino": "LIMON/GUAPILES",
+     "km": 150.0,
+     "costo": 30819.329999999998,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.OSVALDO ARTAVIA CARBALLO"
+    },
+    {
+     "mes": "2026-11",
+     "fecha": "2026-11-13",
+     "boleta": 261594,
+     "destino": "LIMON",
+     "km": 244.0,
+     "costo": 22378.11,
+     "costo_cuadra": true,
+     "fecha_fuera_del_mes": false,
+     "tipo_servicio": "GIRA COMUNAL",
+     "departamento_en_fuente": "DIP.OSVALDO ARTAVIA CARBALLO"
+    }
+   ],
+   "viajes": [
+    {
+     "id": 469,
+     "meses": [
+      "2026-10"
+     ],
+     "destino": "Estados Unidos",
+     "ida": "2026-10-09",
+     "regreso": "2026-10-13",
+     "fechas_venian_como": null,
+     "motivo": "Participación en la actividad denominada: “Desfile de la Hispanidad 2026”, desarrollada por la organización Sector 011 – Yo Soy Costa Rica, entidad dedicada a promover, preservar y fortalecer la identidad cultural costarricense entre las comunidades residentes en los Estados Unidos.",
+     "viaticos": {
+      "costeados_por": "Peculio Propio",
+      "monto": null,
+      "texto": "No aplica"
+     },
+     "pasajes_aereos": {
+      "costeados_por": "Peculio Propio",
+      "monto": null,
+      "texto": "No aplica"
+     },
+     "pasajes_terrestres": {
+      "monto": null,
+      "texto": "No aplica"
+     },
+     "inscripcion": {
+      "monto": 0.0,
+      "texto": null
+     },
+     "notas": []
+    }
+   ]
   },
   "karen-alfaro-jimenez": {
    "vehiculos": [],
@@ -2289,41 +2609,6 @@
     }
    ]
   },
-  "osvaldo-artavia-carballo": {
-   "vehiculos": [],
-   "viajes": [
-    {
-     "id": 469,
-     "meses": [
-      "2026-10"
-     ],
-     "destino": "Estados Unidos",
-     "ida": "2026-10-09",
-     "regreso": "2026-10-13",
-     "fechas_venian_como": null,
-     "motivo": "Participación en la actividad denominada: “Desfile de la Hispanidad 2026”, desarrollada por la organización Sector 011 – Yo Soy Costa Rica, entidad dedicada a promover, preservar y fortalecer la identidad cultural costarricense entre las comunidades residentes en los Estados Unidos.",
-     "viaticos": {
-      "costeados_por": "Peculio Propio",
-      "monto": null,
-      "texto": "No aplica"
-     },
-     "pasajes_aereos": {
-      "costeados_por": "Peculio Propio",
-      "monto": null,
-      "texto": "No aplica"
-     },
-     "pasajes_terrestres": {
-      "monto": null,
-      "texto": "No aplica"
-     },
-     "inscripcion": {
-      "monto": 0.0,
-      "texto": null
-     },
-     "notas": []
-    }
-   ]
-  },
   "gerald-bogantes-rivera": {
    "vehiculos": [],
    "viajes": [
@@ -2411,6 +2696,11 @@
   "GastosViajes: la Asamblea no publico archivo de 2026-05."
  ],
  "variantes_sin_resolver": {
-  "DIP. SADIE BRITTON GONZALEZ": 2
+  "DIP. SADIE BRITTON GONZALEZ": 2,
+  "DIP.JOSELYN FABIOLA SAENZ NUÑEZ": 2,
+  "DIP.KRISTEL LIZETH WARD HUDSON": 3,
+  "DIP.SADIE ESMERALDA BRITTON": 3,
+  "DIP.ARIEL ALONSO MORA FALLAS": 2,
+  "DIP.DANIEL ASDRUBAL SIEZAR CARDENAS": 2
  }
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T18:01:18+00:00",
+  "generado": "2026-12-03T18:02:15+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
@@ -382,14 +382,14 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28098,
-    "nota_alcance": "Agregados calculados sobre las 28098 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-11-26T16:23:16Z",
+    "total": 28120,
+    "nota_alcance": "Agregados calculados sobre las 28120 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-03T17:52:29Z",
     "por_resultado": {
-      "Rechazada": 23827,
-      "Aprobada": 3676,
+      "Rechazada": 23837,
+      "Aprobada": 3686,
       "Retirada": 400,
-      "Pendiente": 194,
+      "Pendiente": 196,
       "Revisión": 1
     },
     "por_anio": {
@@ -397,10 +397,186 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7206
+      "2026": 7228
     },
-    "expedientes_distintos": 1279,
+    "expedientes_distintos": 1283,
     "recientes": [
+      {
+        "numero": "0002",
+        "expediente": "25234",
+        "resultado": "Rechazada",
+        "asunto": "“LEY QUE SANCIONA EL APODERAMIENTO ILEGAL DE ENERGÍA ELÉCTRICA Y LOS DAÑOS AL SISTEMA ELÉCTRICO.",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:52:16Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25234",
+        "resultado": "Aprobada",
+        "asunto": "“LEY QUE SANCIONA EL APODERAMIENTO ILEGAL DE ENERGÍA ELÉCTRICA Y LOS DAÑOS AL SISTEMA ELÉCTRICO.",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:51:47Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25736",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T17:33:44Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25774",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA LA CONTENCIÓN Y SOLUCIÓN DEFINITIVA DE LA PROBLEMÁTICA DERIVADA DE LA QUEBRADA LOS NEGRITOS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T17:32:38Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25774",
+        "resultado": "Aprobada",
+        "asunto": "LEY PARA LA CONTENCIÓN Y SOLUCIÓN DEFINITIVA DE LA PROBLEMÁTICA DERIVADA DE LA QUEBRADA LOS NEGRITOS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T17:31:35Z"
+      },
+      {
+        "numero": "0004",
+        "expediente": "25312",
+        "resultado": "Rechazada",
+        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:30:20Z"
+      },
+      {
+        "numero": "0003",
+        "expediente": "25312",
+        "resultado": "Rechazada",
+        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:29:58Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25312",
+        "resultado": "Rechazada",
+        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:29:26Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25312",
+        "resultado": "Aprobada",
+        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:28:11Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25482",
+        "resultado": "Rechazada",
+        "asunto": "DESAFECTACIÓN DE USO Y DOMINIO PÚBLICO DEL INMUEBLE PROPIEDAD DE LA ASOCIACIÓN ADMINISTRADORA DEL ACUEDUCTO Y ALCANTARILLADO SANITARIO DE SANTA GERTRUDIS CENTRO, DISTRITO SAN JOSÉ, CANTÓN GRECIA DE LA PROVINCIA DE ALAJUELA Y AUTORIZACIÓN PARA DISPONER DEL",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:27:43Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25482",
+        "resultado": "Rechazada",
+        "asunto": "DESAFECTACIÓN DE USO Y DOMINIO PÚBLICO DEL INMUEBLE PROPIEDAD DE LA ASOCIACIÓN ADMINISTRADORA DEL ACUEDUCTO Y ALCANTARILLADO SANITARIO DE SANTA GERTRUDIS CENTRO, DISTRITO SAN JOSÉ, CANTÓN GRECIA DE LA PROVINCIA DE ALAJUELA Y AUTORIZACIÓN PARA DISPONER DEL",
+        "tramite": "II día",
+        "fecha": "2026-12-03T17:26:04Z"
+      },
+      {
+        "numero": "6-38",
+        "expediente": "25731",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA DEL ARTÍCULO 14 BIS DE LA LEY SOBRE EL DESARROLLO DE LA COMUNIDAD (DINADECO) DE 07 DE ABRIL DE 1967",
+        "tramite": "124",
+        "fecha": "2026-12-02T22:00:17Z"
+      },
+      {
+        "numero": "5-38",
+        "expediente": "25731",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA DEL ARTÍCULO 14 BIS DE LA LEY SOBRE EL DESARROLLO DE LA COMUNIDAD (DINADECO) DE 07 DE ABRIL DE 1967",
+        "tramite": "124",
+        "fecha": "2026-12-02T21:59:10Z"
+      },
+      {
+        "numero": "0005",
+        "expediente": "25632",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
+        "tramite": null,
+        "fecha": "2026-12-02T21:50:49Z"
+      },
+      {
+        "numero": "0004",
+        "expediente": "25632",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
+        "tramite": null,
+        "fecha": "2026-12-02T21:50:31Z"
+      },
+      {
+        "numero": "0003",
+        "expediente": "25632",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
+        "tramite": null,
+        "fecha": "2026-12-02T21:50:11Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25632",
+        "resultado": "Aprobada",
+        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
+        "tramite": null,
+        "fecha": "2026-12-02T21:49:52Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25632",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
+        "tramite": null,
+        "fecha": "2026-12-02T21:49:28Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25632",
+        "resultado": "Aprobada",
+        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
+        "tramite": null,
+        "fecha": "2026-12-02T21:47:59Z"
+      },
+      {
+        "numero": "INFORME DE SUBCOMISIÓN",
+        "expediente": "25731",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA DEL ARTÍCULO 14 BIS DE LA LEY SOBRE EL DESARROLLO DE LA COMUNIDAD (DINADECO) DE 07 DE ABRIL DE 1967",
+        "tramite": "124",
+        "fecha": "2026-12-02T21:38:37Z"
+      },
+      {
+        "numero": null,
+        "expediente": "18",
+        "resultado": "Pendiente",
+        "asunto": "Expediente 25.722",
+        "tramite": null,
+        "fecha": "2026-12-02T21:13:44Z"
+      },
+      {
+        "numero": null,
+        "expediente": "18",
+        "resultado": "Pendiente",
+        "asunto": "Expediente 25.758",
+        "tramite": null,
+        "fecha": "2026-12-02T18:09:27Z"
+      },
       {
         "numero": null,
         "expediente": "25729",
@@ -544,182 +720,6 @@
         "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
         "tramite": null,
         "fecha": "2026-11-26T00:44:46Z"
-      },
-      {
-        "numero": "Moción N.° 34-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:44:18Z"
-      },
-      {
-        "numero": "Moción N.° 33-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:43:16Z"
-      },
-      {
-        "numero": "Moción N.° 32-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:42:45Z"
-      },
-      {
-        "numero": "Moción N.° 31-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:42:22Z"
-      },
-      {
-        "numero": "Moción N.° 30-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:41:56Z"
-      },
-      {
-        "numero": "Moción N.° 29-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:41:27Z"
-      },
-      {
-        "numero": "Moción N.° 28-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:40:57Z"
-      },
-      {
-        "numero": "Moción N.° 27-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:40:31Z"
-      },
-      {
-        "numero": "Moción N.° 26-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:40:02Z"
-      },
-      {
-        "numero": "Moción N.° 25-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:39:30Z"
-      },
-      {
-        "numero": "Moción N.° 24-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:39:05Z"
-      },
-      {
-        "numero": "Moción N.° 23-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:38:33Z"
-      },
-      {
-        "numero": "Moción N.° 22-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:38:09Z"
-      },
-      {
-        "numero": "Moción N.° 21-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:37:43Z"
-      },
-      {
-        "numero": "Moción N.° 20-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:37:16Z"
-      },
-      {
-        "numero": "Moción N.° 19-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:36:51Z"
-      },
-      {
-        "numero": "Moción N.° 18-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:36:28Z"
-      },
-      {
-        "numero": "Moción N.° 17-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:35:59Z"
-      },
-      {
-        "numero": "Moción N.° 16-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:35:33Z"
-      },
-      {
-        "numero": "Moción N.° 15-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:35:09Z"
-      },
-      {
-        "numero": "Moción N.° 14-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:34:38Z"
-      },
-      {
-        "numero": "Moción N.° 13-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:34:04Z"
       }
     ]
   },
