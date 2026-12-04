@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T18:02:15+00:00",
+  "generado": "2026-12-04T14:37:33+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
@@ -382,12 +382,12 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28120,
-    "nota_alcance": "Agregados calculados sobre las 28120 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-03T17:52:29Z",
+    "total": 28142,
+    "nota_alcance": "Agregados calculados sobre las 28142 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-03T22:19:32Z",
     "por_resultado": {
-      "Rechazada": 23837,
-      "Aprobada": 3686,
+      "Rechazada": 23850,
+      "Aprobada": 3695,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 1
@@ -397,10 +397,186 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7228
+      "2026": 7250
     },
-    "expedientes_distintos": 1283,
+    "expedientes_distintos": 1284,
     "recientes": [
+      {
+        "numero": null,
+        "expediente": "25543",
+        "resultado": "Aprobada",
+        "asunto": "Aprobación del Convenio marco para el establecimiento de la Alianza Solar Internacional (ISA en inglés)",
+        "tramite": null,
+        "fecha": "2026-12-03T22:19:07Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25543",
+        "resultado": "Aprobada",
+        "asunto": "Aprobación del Convenio marco para el establecimiento de la Alianza Solar Internacional (ISA en inglés)",
+        "tramite": null,
+        "fecha": "2026-12-03T22:18:15Z"
+      },
+      {
+        "numero": "20-29",
+        "expediente": "25736",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T21:33:31Z"
+      },
+      {
+        "numero": "19-29",
+        "expediente": "25736",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T21:32:42Z"
+      },
+      {
+        "numero": null,
+        "expediente": null,
+        "resultado": "Aprobada",
+        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T21:28:08Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25736",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
+        "tramite": "I día",
+        "fecha": "2026-12-03T21:27:07Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25617",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE CERO OCIO EN LAS CÁRCELES",
+        "tramite": null,
+        "fecha": "2026-12-03T19:01:32Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25617",
+        "resultado": "Rechazada",
+        "asunto": "LEY DE CERO OCIO EN LAS CÁRCELES",
+        "tramite": null,
+        "fecha": "2026-12-03T19:01:10Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25617",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE CERO OCIO EN LAS CÁRCELES",
+        "tramite": null,
+        "fecha": "2026-12-03T19:00:37Z"
+      },
+      {
+        "numero": "0013",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:21:36Z"
+      },
+      {
+        "numero": "0012",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:21:17Z"
+      },
+      {
+        "numero": "0011",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:20:58Z"
+      },
+      {
+        "numero": "0010",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:20:45Z"
+      },
+      {
+        "numero": "0009",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:20:30Z"
+      },
+      {
+        "numero": "0008",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:20:15Z"
+      },
+      {
+        "numero": "0007",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:20:01Z"
+      },
+      {
+        "numero": "0006",
+        "expediente": "25615",
+        "resultado": "Aprobada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:19:45Z"
+      },
+      {
+        "numero": "0005",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:19:30Z"
+      },
+      {
+        "numero": "0004",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:19:15Z"
+      },
+      {
+        "numero": "0003",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:19:00Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:18:42Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25615",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
+        "tramite": "II día",
+        "fecha": "2026-12-03T18:18:19Z"
+      },
       {
         "numero": "0002",
         "expediente": "25234",
@@ -544,182 +720,6 @@
         "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
         "tramite": null,
         "fecha": "2026-12-02T21:49:28Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25632",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
-        "tramite": null,
-        "fecha": "2026-12-02T21:47:59Z"
-      },
-      {
-        "numero": "INFORME DE SUBCOMISIÓN",
-        "expediente": "25731",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA DEL ARTÍCULO 14 BIS DE LA LEY SOBRE EL DESARROLLO DE LA COMUNIDAD (DINADECO) DE 07 DE ABRIL DE 1967",
-        "tramite": "124",
-        "fecha": "2026-12-02T21:38:37Z"
-      },
-      {
-        "numero": null,
-        "expediente": "18",
-        "resultado": "Pendiente",
-        "asunto": "Expediente 25.722",
-        "tramite": null,
-        "fecha": "2026-12-02T21:13:44Z"
-      },
-      {
-        "numero": null,
-        "expediente": "18",
-        "resultado": "Pendiente",
-        "asunto": "Expediente 25.758",
-        "tramite": null,
-        "fecha": "2026-12-02T18:09:27Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25729",
-        "resultado": "Rechazada",
-        "asunto": "SEGUNDO PROTOCOLO AL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE COSTA RICA Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA SOBRE LA COOPERACIÓN PARA SUPRIMIR EL TRÁFICO ILÍCITO.",
-        "tramite": null,
-        "fecha": "2026-11-26T16:22:57Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25729",
-        "resultado": "Rechazada",
-        "asunto": "SEGUNDO PROTOCOLO AL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE COSTA RICA Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA SOBRE LA COOPERACIÓN PARA SUPRIMIR EL TRÁFICO ILÍCITO.",
-        "tramite": null,
-        "fecha": "2026-11-26T16:20:43Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25729",
-        "resultado": "Aprobada",
-        "asunto": "SEGUNDO PROTOCOLO AL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE COSTA RICA Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA SOBRE LA COOPERACIÓN PARA SUPRIMIR EL TRÁFICO ILÍCITO.",
-        "tramite": null,
-        "fecha": "2026-11-26T16:19:40Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25729",
-        "resultado": "Aprobada",
-        "asunto": "SEGUNDO PROTOCOLO AL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE COSTA RICA Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA SOBRE LA COOPERACIÓN PARA SUPRIMIR EL TRÁFICO ILÍCITO.",
-        "tramite": null,
-        "fecha": "2026-11-26T16:18:51Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25729",
-        "resultado": "Aprobada",
-        "asunto": "SEGUNDO PROTOCOLO AL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE COSTA RICA Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA SOBRE LA COOPERACIÓN PARA SUPRIMIR EL TRÁFICO ILÍCITO.",
-        "tramite": null,
-        "fecha": "2026-11-26T16:17:30Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25304",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA PROTEGER LA VIDA DE LA PERSONA RECIÉN NACIDA",
-        "tramite": "124",
-        "fecha": "2026-11-26T16:02:56Z"
-      },
-      {
-        "numero": "Moción N.° 03-79 Texto Sustitutivo N.° 2",
-        "expediente": "25363",
-        "resultado": "Aprobada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": "Texto Sustitutivo N.° 2",
-        "fecha": "2026-11-26T15:34:37Z"
-      },
-      {
-        "numero": "Moción N.° 02-79 Texto Sustitutivo N.° 1",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": "Texto Sustitutivo N.° 1",
-        "fecha": "2026-11-26T15:33:44Z"
-      },
-      {
-        "numero": "Moción N.° 44-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:49:10Z"
-      },
-      {
-        "numero": "Moción N.° 43-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:48:43Z"
-      },
-      {
-        "numero": "Moción N.° 42-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:48:17Z"
-      },
-      {
-        "numero": "Moción N.° 41-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:47:52Z"
-      },
-      {
-        "numero": "Moción N.° 40-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:47:25Z"
-      },
-      {
-        "numero": "Moción N.° 39-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:46:59Z"
-      },
-      {
-        "numero": "Moción N.° 38-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:46:14Z"
-      },
-      {
-        "numero": "Moción N.° 37-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:45:40Z"
-      },
-      {
-        "numero": "Moción N.° 36-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:45:14Z"
-      },
-      {
-        "numero": "Moción N.° 35-79",
-        "expediente": "25363",
-        "resultado": "Rechazada",
-        "asunto": "AUTORIZACIÓN PARA EMITIR TÍTULOS VALORES EN EL MERCADO INTERNACIONAL",
-        "tramite": null,
-        "fecha": "2026-11-26T00:44:46Z"
       }
     ]
   },
