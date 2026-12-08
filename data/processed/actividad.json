@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-06T12:00:59+00:00",
+  "generado": "2026-12-08T18:35:28+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
-    "total": 1638,
-    "ultima_actualizacion": "2026-12-02T16:09:48Z",
+    "total": 1639,
+    "ultima_actualizacion": "2026-12-07T16:20:41Z",
     "por_anio": {
       "2017": 7,
       "2018": 253,
@@ -15,9 +15,15 @@
       "2023": 97,
       "2024": 189,
       "2025": 214,
-      "2026": 155
+      "2026": 156
     },
     "recientes": [
+      {
+        "numero": "10996",
+        "titulo": "LEY DE PRESUPUESTO ORDINARIO Y EXTRAORDINARIO DE LA REPÚBLICA PARA EL EJERCICIO ECONÓMICO 2027",
+        "resumen": "El documento 10996 corresponde a la redacción final de la Ley de Presupuesto Ordinario y Extraordinario de la República para el ejercicio económico 2027 (Expediente N.° 25.754). El artículo 7 establece normas de ejecución presupuestaria, incluyendo restricciones para trasladar remanentes salariales, reglas para modificaciones de puestos, limitaciones a la creación y uso de plazas vacantes y condiciones para la ejecuc",
+        "publicada": "2026-12-07T16:20:41Z"
+      },
       {
         "numero": "10995",
         "titulo": "SEGUNDO RESUPUESTO EXTRAORDINARIO DE LA REPÚBLICA Y SEGUNDA  MODIFICACIÓN LEGISLATIVA A LA LEY N.º 10.836, LEY DE PRESUPUESTO ORDINARIO Y EXTRAORDINARIO DE LA REPÚBLICA PARA EL EJERCICIO ECONÓMICO 2026",
@@ -371,23 +377,17 @@
         "titulo": "IMPUESTOS DE PATENTES MUNICIPALES DEL CANTÓN DE MORA",
         "resumen": "Se establece en Mora el pago obligatorio de patente para toda actividad lucrativa, con licencia municipal y fiscalización de la Municipalidad.\nLa presente ley surge del expediente N.° 24.491.",
         "publicada": "2026-04-22T17:14:21Z"
-      },
-      {
-        "numero": "10931",
-        "titulo": "AUTORIZACIÓN A LA MUNICIPALIDAD DE DESAMPARADOS PARA QUE DONE TERRENO DE SU PROPIEDAD AL MINISTERIO DE EDUCACIÓN PÚBLICA EN LOS GUIDO SECTOR #2",
-        "resumen": "Se autoriza a la Municipalidad de Desamparados\na donar un terreno en Los Guido al Ministerio de Educación Pública,\ndestinado a la escuela local.\n\nLa presente ley surge del expediente N.° 25.155.",
-        "publicada": "2026-04-22T17:27:25Z"
       }
     ]
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28142,
-    "nota_alcance": "Agregados calculados sobre las 28142 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-03T22:19:32Z",
+    "total": 28144,
+    "nota_alcance": "Agregados calculados sobre las 28144 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-08T17:47:07Z",
     "por_resultado": {
       "Rechazada": 23850,
-      "Aprobada": 3695,
+      "Aprobada": 3697,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 1
@@ -397,10 +397,26 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7250
+      "2026": 7252
     },
-    "expedientes_distintos": 1284,
+    "expedientes_distintos": 1285,
     "recientes": [
+      {
+        "numero": "Texto Sustittuivo Aprobado 8-12-2026",
+        "expediente": "25711",
+        "resultado": "Aprobada",
+        "asunto": "Texto Sustitutivo aprobado",
+        "tramite": null,
+        "fecha": "2026-12-08T17:46:35Z"
+      },
+      {
+        "numero": "Informe de Subcomisión Unánime Afirmativo",
+        "expediente": "25711",
+        "resultado": "Aprobada",
+        "asunto": "Informe de Subcomisión Unánime Afirmativo",
+        "tramite": null,
+        "fecha": "2026-12-08T17:28:58Z"
+      },
       {
         "numero": null,
         "expediente": "25543",
@@ -704,22 +720,6 @@
         "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
         "tramite": null,
         "fecha": "2026-12-02T21:50:11Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25632",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
-        "tramite": null,
-        "fecha": "2026-12-02T21:49:52Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25632",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA PROHIBIR EL EJERCICIO DE LA ABOGACÍA Y EL NOTARIADO A LAS MAGISTRATURAS SUPLENTES EN ASUNTOS QUE DEBAN SER CONOCIDOS POR LA SALA DE LA CORTE SUPREMA DE JUSTICIA EN LA CUAL SE ENCUENTREN NOMBRADAS",
-        "tramite": null,
-        "fecha": "2026-12-02T21:49:28Z"
       }
     ]
   },
