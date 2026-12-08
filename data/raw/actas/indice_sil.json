@@ -1690,5 +1690,29 @@
   "Hora_Final": "17:00",
   "Nombre_Tipo": "ORDINARIA",
   "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050813",
+  "Id_Sesion": 55845,
+  "Id_Orden_Dia": 1032434,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 104,
+  "Fecha_Sesion": "03/12/2026 00:00:00",
+  "Hora_Inicial": "14:45",
+  "Hora_Final": "18:00",
+  "Nombre_Tipo": "ORDINARIA",
+  "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050832",
+  "Id_Sesion": 55864,
+  "Id_Orden_Dia": 1032449,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 105,
+  "Fecha_Sesion": "07/12/2026 00:00:00",
+  "Hora_Inicial": "14:45",
+  "Hora_Final": "18:00",
+  "Nombre_Tipo": "ORDINARIA",
+  "Nombre_Corto": "PLENARIO"
  }
 ]
