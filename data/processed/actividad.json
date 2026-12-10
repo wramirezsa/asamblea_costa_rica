@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T18:00:48+00:00",
+  "generado": "2026-12-10T14:37:51+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
@@ -382,12 +382,12 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28151,
-    "nota_alcance": "Agregados calculados sobre las 28151 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-09T15:21:59Z",
+    "total": 28157,
+    "nota_alcance": "Agregados calculados sobre las 28157 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-10T03:08:34Z",
     "por_resultado": {
-      "Rechazada": 23856,
-      "Aprobada": 3698,
+      "Rechazada": 23859,
+      "Aprobada": 3701,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 1
@@ -397,10 +397,66 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7259
+      "2026": 7265
     },
-    "expedientes_distintos": 1286,
+    "expedientes_distintos": 1288,
     "recientes": [
+      {
+        "numero": null,
+        "expediente": "25004",
+        "resultado": "Aprobada",
+        "asunto": "Informe de Mayoría",
+        "tramite": "124",
+        "fecha": "2026-12-10T03:05:49Z"
+      },
+      {
+        "numero": "0003",
+        "expediente": "25722",
+        "resultado": "Rechazada",
+        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
+        "tramite": null,
+        "fecha": "2026-12-09T22:12:43Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25722",
+        "resultado": "Rechazada",
+        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
+        "tramite": null,
+        "fecha": "2026-12-09T22:12:30Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25722",
+        "resultado": "Rechazada",
+        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
+        "tramite": null,
+        "fecha": "2026-12-09T22:12:09Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25722",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
+        "tramite": null,
+        "fecha": "2026-12-09T22:11:50Z"
+      },
+      {
+        "numero": "INFORME DE SUBCOMISIÓN",
+        "expediente": "25785",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA DEL INCISO C) DEL ARTÍCULO 2 DE LA LEY GENERAL SOBRE EL VIH SIDA, N°9797 DE 2 DE DICIEMBRE DE 2019 Y SUS REFORMAS",
+        "tramite": "124",
+        "fecha": "2026-12-09T21:01:08Z"
+      },
+      {
+        "numero": "03-40",
+        "expediente": "25785",
+        "resultado": "Aprobada",
+        "asunto": "REFORMA DEL INCISO C) DEL ARTÍCULO 2 DE LA LEY GENERAL SOBRE EL VIH SIDA, N°9797 DE 2 DE DICIEMBRE DE 2019 Y SUS REFORMAS",
+        "tramite": "124",
+        "fecha": "2026-12-09T20:57:30Z"
+      },
       {
         "numero": "24717-II-137-144",
         "expediente": "24717",
@@ -664,62 +720,6 @@
         "asunto": "“LEY QUE SANCIONA EL APODERAMIENTO ILEGAL DE ENERGÍA ELÉCTRICA Y LOS DAÑOS AL SISTEMA ELÉCTRICO.",
         "tramite": "II día",
         "fecha": "2026-12-03T17:51:47Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25736",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T17:33:44Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25774",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA LA CONTENCIÓN Y SOLUCIÓN DEFINITIVA DE LA PROBLEMÁTICA DERIVADA DE LA QUEBRADA LOS NEGRITOS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T17:32:38Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25774",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA LA CONTENCIÓN Y SOLUCIÓN DEFINITIVA DE LA PROBLEMÁTICA DERIVADA DE LA QUEBRADA LOS NEGRITOS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T17:31:35Z"
-      },
-      {
-        "numero": "0004",
-        "expediente": "25312",
-        "resultado": "Rechazada",
-        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
-        "tramite": "II día",
-        "fecha": "2026-12-03T17:30:20Z"
-      },
-      {
-        "numero": "0003",
-        "expediente": "25312",
-        "resultado": "Rechazada",
-        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
-        "tramite": "II día",
-        "fecha": "2026-12-03T17:29:58Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25312",
-        "resultado": "Rechazada",
-        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
-        "tramite": "II día",
-        "fecha": "2026-12-03T17:29:26Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25312",
-        "resultado": "Aprobada",
-        "asunto": "LEY DESAFECTACIÓN DEL USO PÚBLICO Y AUTORIZACIÓN AL INSTITUTO MIXTO DE AYUDA SOCIAL PARA QUE DONE TRES FINCAS DE SU PROPIEDAD EN FAVOR DEL INSTITUTO NACIONAL DE APRENDIAZJE, LA CAJA COSTARRICENSE DE SEGURO SOCIAL Y LA DIRECCION NACIONAL DE CENTROS DE EDUC",
-        "tramite": "II día",
-        "fecha": "2026-12-03T17:28:11Z"
       }
     ]
   },

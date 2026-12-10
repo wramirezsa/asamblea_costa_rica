@@ -1,6 +1,6 @@
 {
  "_fuente": "https://www.asamblea.go.cr/pa/datosabiertos/SitePages/Inicio.aspx",
- "_extraido": "2026-12-09T18:00:49+00:00",
+ "_extraido": "2026-12-10T14:37:52+00:00",
  "periodo_desde": "2026-05",
  "salarios": {
   "2026-05": {
@@ -3486,6 +3486,244 @@
     },
     "kristel-ward-hudson": {
      "monto": 406370.0,
+     "renuncio": false
+    }
+   },
+   "total_declarado": null,
+   "notas": [
+    "Fuente: Planillas de combustible, BCR compras, Departamento Financiero, Asamblea Legislativa.\nNota: Los (as) diputados (as) indentificacos con un asterisco (*) renunciaron a la ayuda técnica de combustible.\nElaborado por: Licda. Teresita Aleman Duran.Tesorería Institucional."
+   ]
+  },
+  "2026-11": {
+   "_fuente": "https://www.asamblea.go.cr/pa/datosabiertos/Documentos%20compartidos/ConsumoCombustible/2026-11-combustible.xlsx",
+   "publicado": "2026-12-09",
+   "por_diputacion": {
+    "nogui-acosta-jaen": {
+     "monto": 111375.0,
+     "renuncio": false
+    },
+    "angela-aguilar-vargas": {
+     "monto": 102799.0,
+     "renuncio": false
+    },
+    "iztaru-alfaro-guerrero": {
+     "monto": null,
+     "renuncio": true
+    },
+    "karen-alfaro-jimenez": {
+     "monto": 492020.0,
+     "renuncio": false
+    },
+    "edgardo-araya-sibaja": {
+     "monto": 149836.0,
+     "renuncio": false
+    },
+    "reynaldo-arias-mora": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "osvaldo-artavia-carballo": {
+     "monto": 100046.0,
+     "renuncio": false
+    },
+    "grethel-maria-avila-vargas": {
+     "monto": 265663.0,
+     "renuncio": false
+    },
+    "marco-badilla-chavarria": {
+     "monto": 47999.0,
+     "renuncio": false
+    },
+    "robert-junior-barrantes-camacho": {
+     "monto": 109488.0,
+     "renuncio": false
+    },
+    "antonio-barzuna-thompson": {
+     "monto": 45001.0,
+     "renuncio": false
+    },
+    "cindy-maria-blanco-gonzalez": {
+     "monto": 251130.0,
+     "renuncio": false
+    },
+    "gerald-bogantes-rivera": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "esmeralda-britton-gonzalez": {
+     "monto": 77003.0,
+     "renuncio": false
+    },
+    "stephan-brunner-neibig": {
+     "monto": 40002.0,
+     "renuncio": false
+    },
+    "jesus-calderon-calderon": {
+     "monto": 409531.0,
+     "renuncio": false
+    },
+    "kattia-calvo-cruz": {
+     "monto": 108143.0,
+     "renuncio": false
+    },
+    "maria-isabel-camareno-camareno": {
+     "monto": 145010.0,
+     "renuncio": false
+    },
+    "ronald-campos-villegas": {
+     "monto": 341810.8,
+     "renuncio": false
+    },
+    "claudia-dobles-camargo": {
+     "monto": 167825.0,
+     "renuncio": false
+    },
+    "ana-ruth-esquivel-medrano": {
+     "monto": 290509.0,
+     "renuncio": false
+    },
+    "marta-eugenia-esquivel-rodriguez": {
+     "monto": null,
+     "renuncio": true
+    },
+    "abril-gordienko-lopez": {
+     "monto": null,
+     "renuncio": true
+    },
+    "nayuribe-guadamuz-rosales": {
+     "monto": 31363.0,
+     "renuncio": false
+    },
+    "eder-hernandez-ulloa": {
+     "monto": 445077.0,
+     "renuncio": false
+    },
+    "victor-hidalgo-solis": {
+     "monto": 215283.0,
+     "renuncio": false
+    },
+    "wilson-alfredo-jimenez-cordero": {
+     "monto": 305549.0,
+     "renuncio": false
+    },
+    "yara-jimenez-fallas": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "norjelens-maria-lobo-vargas": {
+     "monto": 401702.0,
+     "renuncio": false
+    },
+    "karol-vanessa-matamoros-montoya": {
+     "monto": 350882.0,
+     "renuncio": false
+    },
+    "mangell-mc-lean-villalobos": {
+     "monto": 312099.0,
+     "renuncio": false
+    },
+    "ariel-mora-fallas": {
+     "monto": 60000.0,
+     "renuncio": false
+    },
+    "kattya-mora-montoya": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "royner-g-mora-ruiz": {
+     "monto": 282974.0,
+     "renuncio": false
+    },
+    "vianey-mora-vega": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "anna-katharina-muller-castro": {
+     "monto": 26853.0,
+     "renuncio": false
+    },
+    "cindy-murillo-artavia": {
+     "monto": 376140.0,
+     "renuncio": false
+    },
+    "zaira-murillo-marin": {
+     "monto": 226923.0,
+     "renuncio": false
+    },
+    "diana-murillo-murillo": {
+     "monto": null,
+     "renuncio": true
+    },
+    "fernando-obaldia-alvarez": {
+     "monto": 303452.0,
+     "renuncio": false
+    },
+    "mayuli-ortega-guzman": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "salvador-padilla-villanueva": {
+     "monto": 160059.0,
+     "renuncio": false
+    },
+    "juan-manuel-quesada-espinoza": {
+     "monto": 222974.0,
+     "renuncio": false
+    },
+    "alvaro-ramirez-bogantes": {
+     "monto": null,
+     "renuncio": true
+    },
+    "gonzalo-ramirez-zamora": {
+     "monto": 301247.0,
+     "renuncio": false
+    },
+    "maria-eugenia-roman-mora": {
+     "monto": null,
+     "renuncio": true
+    },
+    "joselyn-saenz-nunez": {
+     "monto": 108998.0,
+     "renuncio": false
+    },
+    "janice-sandi-morales": {
+     "monto": 300980.0,
+     "renuncio": false
+    },
+    "sigrid-segura-artavia": {
+     "monto": 0.0,
+     "renuncio": false
+    },
+    "daniel-siezar-cardenas": {
+     "monto": 65489.0,
+     "renuncio": false
+    },
+    "antonio-trejos-mazariegos": {
+     "monto": 55569.0,
+     "renuncio": false
+    },
+    "kattia-maria-ulate-alvarado": {
+     "monto": 139860.0,
+     "renuncio": false
+    },
+    "andrea-valverde-palavicini": {
+     "monto": 267479.0,
+     "renuncio": false
+    },
+    "rafael-vargas-brenes": {
+     "monto": 220960.0,
+     "renuncio": false
+    },
+    "jose-miguel-villalobos-umana": {
+     "monto": 135156.0,
+     "renuncio": false
+    },
+    "jose-maria-villalta-florez-estrada": {
+     "monto": 102060.0,
+     "renuncio": false
+    },
+    "kristel-ward-hudson": {
+     "monto": 411374.0,
      "renuncio": false
     }
    },
