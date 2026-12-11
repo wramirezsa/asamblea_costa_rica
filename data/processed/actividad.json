@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-10T14:37:51+00:00",
+  "generado": "2026-12-11T12:00:51+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
     "total": 1639,
-    "ultima_actualizacion": "2026-12-07T16:20:41Z",
+    "ultima_actualizacion": "2026-12-10T19:40:19Z",
     "por_anio": {
       "2017": 7,
       "2018": 253,
@@ -382,12 +382,12 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28157,
-    "nota_alcance": "Agregados calculados sobre las 28157 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-10T03:08:34Z",
+    "total": 28164,
+    "nota_alcance": "Agregados calculados sobre las 28164 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-10T22:42:53Z",
     "por_resultado": {
-      "Rechazada": 23859,
-      "Aprobada": 3701,
+      "Rechazada": 23862,
+      "Aprobada": 3705,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 1
@@ -397,10 +397,66 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7265
+      "2026": 7272
     },
-    "expedientes_distintos": 1288,
+    "expedientes_distintos": 1290,
     "recientes": [
+      {
+        "numero": "137-II-001",
+        "expediente": "25638",
+        "resultado": "Rechazada",
+        "asunto": "Aprobación de la “Lista de Costa Rica para incorporar los compromisos adicionales en materia de reglamentación nacional en el ámbito de los servicios en su Lista de Compromisos Específicos del Acuerdo General sobre el Comercio de Servicios de la Organizac",
+        "tramite": "II día",
+        "fecha": "2026-12-10T22:42:21Z"
+      },
+      {
+        "numero": "137-II-002",
+        "expediente": "25473",
+        "resultado": "Rechazada",
+        "asunto": "Aprobación del Tratado Constitutivo de la Comunidad de Policías de América",
+        "tramite": "II día",
+        "fecha": "2026-12-10T22:41:42Z"
+      },
+      {
+        "numero": "137-II-001",
+        "expediente": "25473",
+        "resultado": "Rechazada",
+        "asunto": "Aprobación del Tratado Constitutivo de la Comunidad de Policías de América",
+        "tramite": "II día",
+        "fecha": "2026-12-10T22:40:33Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25675",
+        "resultado": "Aprobada",
+        "asunto": "LEY PARA EL USO DEL MECANISMO DE MONITOREO ELECTRÓNICO EN PERSONAS SUJETAS AL APREMIO CORPORAL",
+        "tramite": null,
+        "fecha": "2026-12-10T17:53:44Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25675",
+        "resultado": "Aprobada",
+        "asunto": "LEY PARA EL USO DEL MECANISMO DE MONITOREO ELECTRÓNICO EN PERSONAS SUJETAS AL APREMIO CORPORAL",
+        "tramite": null,
+        "fecha": "2026-12-10T17:53:22Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25753",
+        "resultado": "Aprobada",
+        "asunto": "Reforma al artículo 29 de la Ley de Penalización de la Violencia contra las Mujeres (N.° 8589)",
+        "tramite": null,
+        "fecha": "2026-12-10T15:57:52Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25753",
+        "resultado": "Aprobada",
+        "asunto": "Reforma al artículo 29 de la Ley de Penalización de la Violencia contra las Mujeres (N.° 8589)",
+        "tramite": null,
+        "fecha": "2026-12-10T15:57:16Z"
+      },
       {
         "numero": null,
         "expediente": "25004",
@@ -664,62 +720,6 @@
         "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
         "tramite": "II día",
         "fecha": "2026-12-03T18:19:45Z"
-      },
-      {
-        "numero": "0005",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:19:30Z"
-      },
-      {
-        "numero": "0004",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:19:15Z"
-      },
-      {
-        "numero": "0003",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:19:00Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:18:42Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:18:19Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25234",
-        "resultado": "Rechazada",
-        "asunto": "“LEY QUE SANCIONA EL APODERAMIENTO ILEGAL DE ENERGÍA ELÉCTRICA Y LOS DAÑOS AL SISTEMA ELÉCTRICO.",
-        "tramite": "II día",
-        "fecha": "2026-12-03T17:52:16Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25234",
-        "resultado": "Aprobada",
-        "asunto": "“LEY QUE SANCIONA EL APODERAMIENTO ILEGAL DE ENERGÍA ELÉCTRICA Y LOS DAÑOS AL SISTEMA ELÉCTRICO.",
-        "tramite": "II día",
-        "fecha": "2026-12-03T17:51:47Z"
       }
     ]
   },
