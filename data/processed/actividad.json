@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T12:00:41+00:00",
+  "generado": "2026-12-14T18:00:35+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
@@ -382,12 +382,12 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28164,
-    "nota_alcance": "Agregados calculados sobre las 28164 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-10T22:42:53Z",
+    "total": 28166,
+    "nota_alcance": "Agregados calculados sobre las 28166 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-14T15:38:40Z",
     "por_resultado": {
-      "Rechazada": 23862,
-      "Aprobada": 3705,
+      "Rechazada": 23863,
+      "Aprobada": 3706,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 1
@@ -397,10 +397,26 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7272
+      "2026": 7274
     },
-    "expedientes_distintos": 1290,
+    "expedientes_distintos": 1292,
     "recientes": [
+      {
+        "numero": "Moción N.° 05-12",
+        "expediente": "10122026",
+        "resultado": "Rechazada",
+        "asunto": "Investigación Transpacífico",
+        "tramite": null,
+        "fecha": "2026-12-14T15:37:17Z"
+      },
+      {
+        "numero": "Moción N.° 03-19",
+        "expediente": "25699",
+        "resultado": "Aprobada",
+        "asunto": "INVESTIGACIÓN  SOBRE LA ADMINISTRACIÓN, EJECUCIÓN, CONTROL, FISCALIZACIÓN Y TRANSPARENCIA EN EL USO DE LOS RECURSOS PÚBLICOS ADMINISTRADOS POR LAS UNIVERSIDADES ESTATALES, PARTICULARMENTE AQUELLOS PROVENIENTES DEL FONDO EPECIAL PARA EL FINANCIAMIENTO DE L",
+        "tramite": null,
+        "fecha": "2026-12-14T15:26:20Z"
+      },
       {
         "numero": "137-II-001",
         "expediente": "25638",
@@ -704,22 +720,6 @@
         "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
         "tramite": "II día",
         "fecha": "2026-12-03T18:20:15Z"
-      },
-      {
-        "numero": "0007",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:20:01Z"
-      },
-      {
-        "numero": "0006",
-        "expediente": "25615",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:19:45Z"
       }
     ]
   },
