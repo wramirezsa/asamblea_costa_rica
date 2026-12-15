@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T18:00:35+00:00",
+  "generado": "2026-12-15T12:00:36+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
@@ -382,12 +382,12 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28166,
-    "nota_alcance": "Agregados calculados sobre las 28166 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-14T15:38:40Z",
+    "total": 28167,
+    "nota_alcance": "Agregados calculados sobre las 28167 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-14T22:09:29Z",
     "por_resultado": {
       "Rechazada": 23863,
-      "Aprobada": 3706,
+      "Aprobada": 3707,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 1
@@ -397,10 +397,18 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7274
+      "2026": 7275
     },
-    "expedientes_distintos": 1292,
+    "expedientes_distintos": 1293,
     "recientes": [
+      {
+        "numero": "INFORME DE SUBCOMISIÓN",
+        "expediente": "25724",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE CREACIÓN DEL ESTATUTO DE EMPLEO PÚBLICO DEL INSTITUTO NACIONAL DE APRENDIZAJE.",
+        "tramite": "INFORME DE SUBCOMISION",
+        "fecha": "2026-12-14T22:08:11Z"
+      },
       {
         "numero": "Moción N.° 05-12",
         "expediente": "10122026",
@@ -712,21 +720,13 @@
         "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
         "tramite": "II día",
         "fecha": "2026-12-03T18:20:30Z"
-      },
-      {
-        "numero": "0008",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:20:15Z"
       }
     ]
   },
   "intervenciones": {
     "_fuente": "https://www.asamblea.go.cr/Diputados/_api/web/lists/getbytitle('intervenciones_2026_2030')/items?%24top=5000&%24select=Id%2CDiputadoId%2CFileLeafRef%2CFileRef%2CModified%2CCreated&%24orderby=Modified%20desc",
     "total": 327,
-    "ultima_actualizacion": "2026-11-25T16:46:44Z",
+    "ultima_actualizacion": "2026-12-15T00:07:31Z",
     "diputaciones_con_registro": 56,
     "sin_registro": [
       "juan-manuel-quesada-espinoza"
@@ -744,7 +744,7 @@
           "archivo": "Eder Hernández Ulloa, Octubre 2026.docx",
           "periodo": null,
           "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Eder Hernández Ulloa, Octubre 2026.docx",
-          "modificado": "2026-11-25T16:46:44Z"
+          "modificado": "2026-12-15T00:07:31Z"
         }
       ],
       "cindy-murillo-artavia": [
