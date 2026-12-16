@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T12:00:36+00:00",
+  "generado": "2026-12-16T12:00:35+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
@@ -382,25 +382,225 @@
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28167,
-    "nota_alcance": "Agregados calculados sobre las 28167 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-14T22:09:29Z",
+    "total": 28192,
+    "nota_alcance": "Agregados calculados sobre las 28192 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-16T02:05:22Z",
     "por_resultado": {
-      "Rechazada": 23863,
-      "Aprobada": 3707,
+      "Rechazada": 23878,
+      "Aprobada": 3716,
       "Retirada": 400,
       "Pendiente": 196,
-      "Revisión": 1
+      "Revisión": 2
     },
     "por_anio": {
       "2022": 3250,
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7275
+      "2026": 7300
     },
-    "expedientes_distintos": 1293,
+    "expedientes_distintos": 1298,
     "recientes": [
+      {
+        "numero": "Moción N.° 09",
+        "expediente": "25667",
+        "resultado": "Aprobada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-16T02:04:36Z"
+      },
+      {
+        "numero": "Expediente completo",
+        "expediente": "25320",
+        "resultado": "Revisión",
+        "asunto": "FORTALECIMIENTO DEL CONTROL TRIBUTARIO",
+        "tramite": null,
+        "fecha": "2026-12-15T23:35:42Z"
+      },
+      {
+        "numero": "Moción N.° 08",
+        "expediente": "25667",
+        "resultado": "Rechazada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:07:39Z"
+      },
+      {
+        "numero": "Moción N.° 07",
+        "expediente": "25667",
+        "resultado": "Rechazada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:07:16Z"
+      },
+      {
+        "numero": "Moción N.° 06",
+        "expediente": "25667",
+        "resultado": "Aprobada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:06:48Z"
+      },
+      {
+        "numero": "Moción N.° 05",
+        "expediente": "25667",
+        "resultado": "Rechazada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:06:25Z"
+      },
+      {
+        "numero": "Moción N.° 04",
+        "expediente": "25667",
+        "resultado": "Rechazada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:05:57Z"
+      },
+      {
+        "numero": "Moción N.° 03",
+        "expediente": "25667",
+        "resultado": "Rechazada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:05:31Z"
+      },
+      {
+        "numero": "Moción N.° 02",
+        "expediente": "25667",
+        "resultado": "Aprobada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:05:07Z"
+      },
+      {
+        "numero": "Moción N.° 01",
+        "expediente": "25667",
+        "resultado": "Rechazada",
+        "asunto": "LUCHA CONTRA EVASIÓN FISCAL POR EL USO DE COMPROBANTES FALSOS",
+        "tramite": null,
+        "fecha": "2026-12-15T23:04:00Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25851",
+        "resultado": "Aprobada",
+        "asunto": "DEROGATORIA DE LA LEY DE CREACIÓN DEL DISTRITO CÍVICO DEL BICENTENARIO DE LA REPÚBLICA DE COSTA RICA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T22:30:47Z"
+      },
+      {
+        "numero": "0003",
+        "expediente": "25678",
+        "resultado": "Rechazada",
+        "asunto": "IGUAL SALARIO, IGUAL COTIZACIÓN, LIBRE ELECCIÓN DEL PERSONAL JUDICIAL EN EL FONDO DE PENSIONES Y JUBILACIONES DEL PODER JUDICIAL",
+        "tramite": null,
+        "fecha": "2026-12-15T21:15:13Z"
+      },
+      {
+        "numero": "0002",
+        "expediente": "25678",
+        "resultado": "Rechazada",
+        "asunto": "IGUAL SALARIO, IGUAL COTIZACIÓN, LIBRE ELECCIÓN DEL PERSONAL JUDICIAL EN EL FONDO DE PENSIONES Y JUBILACIONES DEL PODER JUDICIAL",
+        "tramite": null,
+        "fecha": "2026-12-15T21:14:59Z"
+      },
+      {
+        "numero": "0001",
+        "expediente": "25678",
+        "resultado": "Rechazada",
+        "asunto": "IGUAL SALARIO, IGUAL COTIZACIÓN, LIBRE ELECCIÓN DEL PERSONAL JUDICIAL EN EL FONDO DE PENSIONES Y JUBILACIONES DEL PODER JUDICIAL",
+        "tramite": null,
+        "fecha": "2026-12-15T21:14:35Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25678",
+        "resultado": "Aprobada",
+        "asunto": "IGUAL SALARIO, IGUAL COTIZACIÓN, LIBRE ELECCIÓN DEL PERSONAL JUDICIAL EN EL FONDO DE PENSIONES Y JUBILACIONES DEL PODER JUDICIAL",
+        "tramite": null,
+        "fecha": "2026-12-15T21:13:46Z"
+      },
+      {
+        "numero": "137-I-006",
+        "expediente": "25597",
+        "resultado": "Rechazada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T21:04:43Z"
+      },
+      {
+        "numero": "137-I-004",
+        "expediente": "25597",
+        "resultado": "Rechazada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T21:03:36Z"
+      },
+      {
+        "numero": "137-I-003",
+        "expediente": "25597",
+        "resultado": "Rechazada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T21:02:52Z"
+      },
+      {
+        "numero": "137-I-002",
+        "expediente": "25597",
+        "resultado": "Rechazada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T20:58:58Z"
+      },
+      {
+        "numero": "137-I-001",
+        "expediente": "25597",
+        "resultado": "Rechazada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T20:57:04Z"
+      },
+      {
+        "numero": "137-I-007",
+        "expediente": "25597",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T20:52:26Z"
+      },
+      {
+        "numero": "137-I-005",
+        "expediente": "25597",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE CREACIÓN Y CELEBRACIÓN DEL DÍA NACIONAL DE LA FAMILIA",
+        "tramite": "I día",
+        "fecha": "2026-12-15T20:41:47Z"
+      },
+      {
+        "numero": "TEXTO SUSTITUTIVO",
+        "expediente": "25708",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE PREVENCIÓN Y ATENCIÓN TEMPRANA DE SITUACIONES DE RIESGO EN PERSONAS MENORES DE EDAD",
+        "tramite": "124",
+        "fecha": "2026-12-15T17:37:19Z"
+      },
+      {
+        "numero": "INFORME DE SUBCOMISIÓN",
+        "expediente": "25708",
+        "resultado": "Aprobada",
+        "asunto": "LEY DE PREVENCIÓN Y ATENCIÓN TEMPRANA DE SITUACIONES DE RIESGO EN PERSONAS MENORES DE EDAD",
+        "tramite": "124",
+        "fecha": "2026-12-15T17:35:42Z"
+      },
+      {
+        "numero": "24251-II-137-0021",
+        "expediente": "24251",
+        "resultado": "Rechazada",
+        "asunto": "LEY PARA EL FORTALECIMIENTO DE MINISTERIO DE SALUD EN LA GESTIÓN Y DISPOSICIÓN FINAL DE RESIDUOS SÓLIDOS",
+        "tramite": "II día",
+        "fecha": "2026-12-15T16:55:52Z"
+      },
       {
         "numero": "INFORME DE SUBCOMISIÓN",
         "expediente": "25724",
@@ -520,213 +720,13 @@
         "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
         "tramite": null,
         "fecha": "2026-12-09T22:11:50Z"
-      },
-      {
-        "numero": "INFORME DE SUBCOMISIÓN",
-        "expediente": "25785",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA DEL INCISO C) DEL ARTÍCULO 2 DE LA LEY GENERAL SOBRE EL VIH SIDA, N°9797 DE 2 DE DICIEMBRE DE 2019 Y SUS REFORMAS",
-        "tramite": "124",
-        "fecha": "2026-12-09T21:01:08Z"
-      },
-      {
-        "numero": "03-40",
-        "expediente": "25785",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA DEL INCISO C) DEL ARTÍCULO 2 DE LA LEY GENERAL SOBRE EL VIH SIDA, N°9797 DE 2 DE DICIEMBRE DE 2019 Y SUS REFORMAS",
-        "tramite": "124",
-        "fecha": "2026-12-09T20:57:30Z"
-      },
-      {
-        "numero": "24717-II-137-144",
-        "expediente": "24717",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA REGULAR LA EXPLORACIÓN Y EXPLOTACIÓN DE MINERÍA METÁLICA RESPONSABLE EN EL DISTRITO DE CUTRIS DEL CANTÓN DE SAN CARLOS, PROVINCIA DE ALAJUELA. REFORMAS Y ADICIONES AL CÓDIGO DE MINERÍA, LEY NO. 6797 DEL 04 DE OCTUBRE DE 1982 Y SUS REFORMAS. ANTES",
-        "tramite": "II día",
-        "fecha": "2026-12-08T23:16:51Z"
-      },
-      {
-        "numero": "24717-II-137-142",
-        "expediente": "24717",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA REGULAR LA EXPLORACIÓN Y EXPLOTACIÓN DE MINERÍA METÁLICA RESPONSABLE EN EL DISTRITO DE CUTRIS DEL CANTÓN DE SAN CARLOS, PROVINCIA DE ALAJUELA. REFORMAS Y ADICIONES AL CÓDIGO DE MINERÍA, LEY NO. 6797 DEL 04 DE OCTUBRE DE 1982 Y SUS REFORMAS. ANTES",
-        "tramite": "II día",
-        "fecha": "2026-12-08T23:13:00Z"
-      },
-      {
-        "numero": "0004",
-        "expediente": "25644",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA REGLAMENTAR TRANSPARENCIA Y ANTI-CABIDELDEO EN NOMBRAMIENTOS PÚBLICOS DE LA ASAMBLEA LEGISLATIVA",
-        "tramite": null,
-        "fecha": "2026-12-08T20:54:46Z"
-      },
-      {
-        "numero": "0003",
-        "expediente": "25644",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA REGLAMENTAR TRANSPARENCIA Y ANTI-CABIDELDEO EN NOMBRAMIENTOS PÚBLICOS DE LA ASAMBLEA LEGISLATIVA",
-        "tramite": null,
-        "fecha": "2026-12-08T20:54:31Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25644",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA REGLAMENTAR TRANSPARENCIA Y ANTI-CABIDELDEO EN NOMBRAMIENTOS PÚBLICOS DE LA ASAMBLEA LEGISLATIVA",
-        "tramite": null,
-        "fecha": "2026-12-08T20:54:15Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25644",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA REGLAMENTAR TRANSPARENCIA Y ANTI-CABIDELDEO EN NOMBRAMIENTOS PÚBLICOS DE LA ASAMBLEA LEGISLATIVA",
-        "tramite": null,
-        "fecha": "2026-12-08T20:53:54Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25644",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA REGLAMENTAR TRANSPARENCIA Y ANTI-CABIDELDEO EN NOMBRAMIENTOS PÚBLICOS DE LA ASAMBLEA LEGISLATIVA",
-        "tramite": null,
-        "fecha": "2026-12-08T20:53:34Z"
-      },
-      {
-        "numero": "Texto Sustittuivo Aprobado 8-12-2026",
-        "expediente": "25711",
-        "resultado": "Aprobada",
-        "asunto": "Texto Sustitutivo aprobado",
-        "tramite": null,
-        "fecha": "2026-12-08T17:46:35Z"
-      },
-      {
-        "numero": "Informe de Subcomisión Unánime Afirmativo",
-        "expediente": "25711",
-        "resultado": "Aprobada",
-        "asunto": "Informe de Subcomisión Unánime Afirmativo",
-        "tramite": null,
-        "fecha": "2026-12-08T17:28:58Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25543",
-        "resultado": "Aprobada",
-        "asunto": "Aprobación del Convenio marco para el establecimiento de la Alianza Solar Internacional (ISA en inglés)",
-        "tramite": null,
-        "fecha": "2026-12-03T22:19:07Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25543",
-        "resultado": "Aprobada",
-        "asunto": "Aprobación del Convenio marco para el establecimiento de la Alianza Solar Internacional (ISA en inglés)",
-        "tramite": null,
-        "fecha": "2026-12-03T22:18:15Z"
-      },
-      {
-        "numero": "20-29",
-        "expediente": "25736",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T21:33:31Z"
-      },
-      {
-        "numero": "19-29",
-        "expediente": "25736",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T21:32:42Z"
-      },
-      {
-        "numero": "27-29",
-        "expediente": "25774",
-        "resultado": "Aprobada",
-        "asunto": "LEY PARA LA CONTENCIÓN Y SOLUCIÓN DEFINITIVA DE LA PROBLEMÁTICA DERIVADA DE LA QUEBRADA LOS NEGRITOS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T21:28:08Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25736",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA PARCIAL A LA LEY GENERAL DE ADUANAS, LEY N °. 7557, DEL 01 DE JULIO DE 1996 Y SUS REFORMAS",
-        "tramite": "I día",
-        "fecha": "2026-12-03T21:27:07Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25617",
-        "resultado": "Aprobada",
-        "asunto": "LEY DE CERO OCIO EN LAS CÁRCELES",
-        "tramite": null,
-        "fecha": "2026-12-03T19:01:32Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25617",
-        "resultado": "Rechazada",
-        "asunto": "LEY DE CERO OCIO EN LAS CÁRCELES",
-        "tramite": null,
-        "fecha": "2026-12-03T19:01:10Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25617",
-        "resultado": "Aprobada",
-        "asunto": "LEY DE CERO OCIO EN LAS CÁRCELES",
-        "tramite": null,
-        "fecha": "2026-12-03T19:00:37Z"
-      },
-      {
-        "numero": "0013",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:21:36Z"
-      },
-      {
-        "numero": "0012",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:21:17Z"
-      },
-      {
-        "numero": "0011",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:20:58Z"
-      },
-      {
-        "numero": "0010",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:20:45Z"
-      },
-      {
-        "numero": "0009",
-        "expediente": "25615",
-        "resultado": "Rechazada",
-        "asunto": "LEY PARA COMBATIR LAS ASOCIACIONES CRIMINALES",
-        "tramite": "II día",
-        "fecha": "2026-12-03T18:20:30Z"
       }
     ]
   },
   "intervenciones": {
     "_fuente": "https://www.asamblea.go.cr/Diputados/_api/web/lists/getbytitle('intervenciones_2026_2030')/items?%24top=5000&%24select=Id%2CDiputadoId%2CFileLeafRef%2CFileRef%2CModified%2CCreated&%24orderby=Modified%20desc",
-    "total": 327,
-    "ultima_actualizacion": "2026-12-15T00:07:31Z",
+    "total": 347,
+    "ultima_actualizacion": "2026-12-15T16:48:16Z",
     "diputaciones_con_registro": 56,
     "sin_registro": [
       "juan-manuel-quesada-espinoza"
@@ -739,6 +739,862 @@
       "archivo sin diputacion conocida: Hernández Ulloa, mayo 2026.docx"
     ],
     "por_diputacion": {
+      "wilson-alfredo-jimenez-cordero": [
+        {
+          "archivo": "Wilson Alfredo Jimenez Cordero-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:48:16Z"
+        },
+        {
+          "archivo": "Wilson Alfredo Jimenez Cordero-octubre 2026.docx",
+          "periodo": "octubre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-octubre 2026.docx",
+          "modificado": "2026-11-12T17:21:20Z"
+        },
+        {
+          "archivo": "Wilson Alfredo Jimenez Cordero-septiembre 2026.docx",
+          "periodo": "septiembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-septiembre 2026.docx",
+          "modificado": "2026-10-13T16:36:16Z"
+        },
+        {
+          "archivo": "Wilson Alfredo Jimenez Cordero- agosto 2026.docx",
+          "periodo": "agosto 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero- agosto 2026.docx",
+          "modificado": "2026-09-09T21:36:49Z"
+        },
+        {
+          "archivo": "Wilson Alfredo Jimenez Cordero-julio 2026.docx",
+          "periodo": "julio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-julio 2026.docx",
+          "modificado": "2026-08-12T21:44:00Z"
+        },
+        {
+          "archivo": "Wilson Alfredo Jiménez Cordero-junio 2026.docx",
+          "periodo": "junio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jiménez Cordero-junio 2026.docx",
+          "modificado": "2026-07-02T20:17:09Z"
+        },
+        {
+          "archivo": "Wilson Alfredo Jiménez Cordero-mayo 2026.docx",
+          "periodo": "mayo 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jiménez Cordero-mayo 2026.docx",
+          "modificado": "2026-06-10T16:20:19Z"
+        }
+      ],
+      "vianey-mora-vega": [
+        {
+          "archivo": "Vianey Mora Vega- noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vianey Mora Vega- noviembre 2026.docx",
+          "modificado": "2026-12-15T16:48:02Z"
+        },
+        {
+          "archivo": "Mora Vega, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, octubre 2026.docx",
+          "modificado": "2026-11-12T16:43:46Z"
+        },
+        {
+          "archivo": "Mora Vega, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:05:47Z"
+        },
+        {
+          "archivo": "Mora Vega, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, agosto 2026.docx",
+          "modificado": "2026-09-09T21:10:49Z"
+        },
+        {
+          "archivo": "Mora Vega, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, julio 2026.docx",
+          "modificado": "2026-08-06T23:00:39Z"
+        },
+        {
+          "archivo": "Mora Vega, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, mayo 2026.docx",
+          "modificado": "2026-06-10T15:29:24Z"
+        }
+      ],
+      "sigrid-segura-artavia": [
+        {
+          "archivo": "Sigrid Segura Artavia-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:47:45Z"
+        },
+        {
+          "archivo": "Sigrid Segura Artavia-octubre 2026.docx",
+          "periodo": "octubre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-octubre 2026.docx",
+          "modificado": "2026-11-12T17:20:19Z"
+        },
+        {
+          "archivo": "Sigrid Segura Artavia-septiembre 2026.docx",
+          "periodo": "septiembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-septiembre 2026.docx",
+          "modificado": "2026-10-13T16:36:00Z"
+        },
+        {
+          "archivo": "Sigrid Segura Artavia-agosto 2026.docx",
+          "periodo": "agosto 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-agosto 2026.docx",
+          "modificado": "2026-09-09T21:36:29Z"
+        },
+        {
+          "archivo": "Sigrid Segura Artavia-julio 2026.docx",
+          "periodo": "julio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-julio 2026.docx",
+          "modificado": "2026-08-12T21:43:17Z"
+        },
+        {
+          "archivo": "Sigrid Segura Artavia-junio 2026.docx",
+          "periodo": "junio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-junio 2026.docx",
+          "modificado": "2026-07-02T20:16:48Z"
+        },
+        {
+          "archivo": "Sigrid Segura Artavia-mayo 2026.docx",
+          "periodo": "mayo 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-mayo 2026.docx",
+          "modificado": "2026-06-10T16:20:05Z"
+        }
+      ],
+      "karen-alfaro-jimenez": [
+        {
+          "archivo": "Karen Alfaro Jimenez-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:47:24Z"
+        },
+        {
+          "archivo": "Karen Alfaro Jimenez-octubre 2026.docx",
+          "periodo": "octubre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-octubre 2026.docx",
+          "modificado": "2026-11-12T17:19:28Z"
+        },
+        {
+          "archivo": "Karen Alfaro Jimenez-septiembre 2026.docx",
+          "periodo": "septiembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-septiembre 2026.docx",
+          "modificado": "2026-10-13T16:35:27Z"
+        },
+        {
+          "archivo": "Karen Alfaro Jimenez-agosto 2026.docx",
+          "periodo": "agosto 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-agosto 2026.docx",
+          "modificado": "2026-09-09T21:35:56Z"
+        },
+        {
+          "archivo": "Karen Alfaro Jimenez-julio 2026.docx",
+          "periodo": "julio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-julio 2026.docx",
+          "modificado": "2026-08-12T21:42:23Z"
+        },
+        {
+          "archivo": "Karen Alfaro Jiménez-junio 2026.docx",
+          "periodo": "junio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jiménez-junio 2026.docx",
+          "modificado": "2026-07-02T20:16:08Z"
+        },
+        {
+          "archivo": "Karen Alfaro Jiménez-mayo 2026.docx",
+          "periodo": "mayo 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jiménez-mayo 2026.docx",
+          "modificado": "2026-06-10T16:19:22Z"
+        }
+      ],
+      "jose-miguel-villalobos-umana": [
+        {
+          "archivo": "Jose Miguel Villalobos Umana-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Jose Miguel Villalobos Umana-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:47:06Z"
+        },
+        {
+          "archivo": "José Miguel Villalobos Umaña, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, octubre 2026.docx",
+          "modificado": "2026-11-12T16:59:34Z"
+        },
+        {
+          "archivo": "José Miguel Villalobos Umaña, septiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, septiembre 2026.docx",
+          "modificado": "2026-10-13T16:12:08Z"
+        },
+        {
+          "archivo": "José Miguel Villalobos Umaña, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, agosto 2026.docx",
+          "modificado": "2026-09-09T21:22:37Z"
+        },
+        {
+          "archivo": "José Miguel Villalobos Umaña, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, julio 2026.docx",
+          "modificado": "2026-08-06T23:15:53Z"
+        },
+        {
+          "archivo": "José Miguel Villalobos Umaña, mayo 2026 - copia (3).docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, mayo 2026 - copia (3).docx",
+          "modificado": "2026-06-22T20:00:53Z"
+        }
+      ],
+      "grethel-maria-avila-vargas": [
+        {
+          "archivo": "Grethel Maria Avila Vargas-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:46:49Z"
+        },
+        {
+          "archivo": "Grethel Maria Avila Vargas-octubre 2026.docx",
+          "periodo": "octubre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-octubre 2026.docx",
+          "modificado": "2026-11-12T17:19:02Z"
+        },
+        {
+          "archivo": "Grethel Maria Avila Vargas-septiembre 2026.docx",
+          "periodo": "septiembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-septiembre 2026.docx",
+          "modificado": "2026-10-13T16:35:11Z"
+        },
+        {
+          "archivo": "Grethel Maria Avila Vargas-agosto 2026.docx",
+          "periodo": "agosto 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-agosto 2026.docx",
+          "modificado": "2026-09-09T21:35:37Z"
+        },
+        {
+          "archivo": "Grethel Maria Avila Vargas-julio 2026.docx",
+          "periodo": "julio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-julio 2026.docx",
+          "modificado": "2026-08-12T21:41:57Z"
+        },
+        {
+          "archivo": "Gréthel Maria Ávila Vargas-junio 2026.docx",
+          "periodo": "junio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gréthel Maria Ávila Vargas-junio 2026.docx",
+          "modificado": "2026-07-02T20:15:48Z"
+        },
+        {
+          "archivo": "Gréthel Maria Ávila Vargas-mayo 2026.docx",
+          "periodo": "mayo 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gréthel Maria Ávila Vargas-mayo 2026.docx",
+          "modificado": "2026-06-10T16:18:57Z"
+        }
+      ],
+      "gerald-bogantes-rivera": [
+        {
+          "archivo": "Gerald Bogantes Rivera-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:46:31Z"
+        },
+        {
+          "archivo": "Gerald Bogantes Rivera-octubre 2026.docx",
+          "periodo": "octubre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-octubre 2026.docx",
+          "modificado": "2026-11-12T17:18:42Z"
+        },
+        {
+          "archivo": "Gerald Bogantes Rivera-septiembre 2026.docx",
+          "periodo": "septiembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-septiembre 2026.docx",
+          "modificado": "2026-10-13T16:34:56Z"
+        },
+        {
+          "archivo": "Gerald Bogantes Rivera-agosto 2026.docx",
+          "periodo": "agosto 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-agosto 2026.docx",
+          "modificado": "2026-09-09T21:35:20Z"
+        },
+        {
+          "archivo": "Gerald Bogantes Rivera-julio 2026.docx",
+          "periodo": "julio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-julio 2026.docx",
+          "modificado": "2026-08-12T21:41:35Z"
+        },
+        {
+          "archivo": "Gerald Bogantes Rivera-junio 2026.docx",
+          "periodo": "junio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-junio 2026.docx",
+          "modificado": "2026-07-02T20:15:27Z"
+        },
+        {
+          "archivo": "Gerald Bogantes Rivera-mayo 2026.docx",
+          "periodo": "mayo 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-mayo 2026.docx",
+          "modificado": "2026-06-10T16:18:41Z"
+        }
+      ],
+      "fernando-obaldia-alvarez": [
+        {
+          "archivo": "Fernando Obaldia Alvarez-noviembre 2026.docx",
+          "periodo": "noviembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-noviembre 2026.docx",
+          "modificado": "2026-12-15T16:46:14Z"
+        },
+        {
+          "archivo": "Fernando Obaldia Alvarez-octubre 2026.docx",
+          "periodo": "octubre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-octubre 2026.docx",
+          "modificado": "2026-11-12T17:18:25Z"
+        },
+        {
+          "archivo": "Fernando Obaldia Alvarez-septiembre 2026.docx",
+          "periodo": "septiembre 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-septiembre 2026.docx",
+          "modificado": "2026-10-13T16:34:28Z"
+        },
+        {
+          "archivo": "Fernando Obaldia Alvarez-agosto 2026.docx",
+          "periodo": "agosto 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-agosto 2026.docx",
+          "modificado": "2026-09-09T21:35:05Z"
+        },
+        {
+          "archivo": "Fernando Obaldia Alvarez-julio 2026.docx",
+          "periodo": "julio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-julio 2026.docx",
+          "modificado": "2026-08-12T21:41:13Z"
+        },
+        {
+          "archivo": "Fernando Obaldía Álvarez-junio 2026.docx",
+          "periodo": "junio 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldía Álvarez-junio 2026.docx",
+          "modificado": "2026-07-02T20:15:11Z"
+        },
+        {
+          "archivo": "Fernando Obaldía Álvarez-mayo 2026.docx",
+          "periodo": "mayo 2026",
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldía Álvarez-mayo 2026.docx",
+          "modificado": "2026-06-10T16:00:32Z"
+        }
+      ],
+      "rafael-vargas-brenes": [
+        {
+          "archivo": "Vargas, Rafael, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas, Rafael, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:41:25Z"
+        },
+        {
+          "archivo": "Vargas, Rafael, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas, Rafael, octubre 2026.docx",
+          "modificado": "2026-11-12T16:52:29Z"
+        },
+        {
+          "archivo": "Vargas Brenes, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:10:55Z"
+        },
+        {
+          "archivo": "Vargas Brenes, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, agosto 2026.docx",
+          "modificado": "2026-09-09T21:18:33Z"
+        },
+        {
+          "archivo": "Vargas Brenes, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, julio 2026.docx",
+          "modificado": "2026-08-06T23:12:27Z"
+        },
+        {
+          "archivo": "Vargas Brenes, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, junio 2026.docx",
+          "modificado": "2026-07-02T21:12:42Z"
+        },
+        {
+          "archivo": "Vargas Brenes, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, mayo 2026.docx",
+          "modificado": "2026-06-10T15:44:45Z"
+        }
+      ],
+      "andrea-valverde-palavicini": [
+        {
+          "archivo": "Valverde, Andrea, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde, Andrea, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:41:04Z"
+        },
+        {
+          "archivo": "Valverde, Andrea, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde, Andrea, octubre 2026.docx",
+          "modificado": "2026-11-12T16:52:05Z"
+        },
+        {
+          "archivo": "Valverde Palavicini, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:10:36Z"
+        },
+        {
+          "archivo": "Valverde Palavicini, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, agosto 2026.docx",
+          "modificado": "2026-09-09T21:18:05Z"
+        },
+        {
+          "archivo": "Valverde Palavicini, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, julio 2026.docx",
+          "modificado": "2026-08-06T23:12:03Z"
+        },
+        {
+          "archivo": "Valverde Palavicini, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, junio 2026.docx",
+          "modificado": "2026-07-02T21:12:19Z"
+        },
+        {
+          "archivo": "Valverde Palavicini, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, mayo 2026.docx",
+          "modificado": "2026-06-10T15:44:25Z"
+        }
+      ],
+      "joselyn-saenz-nunez": [
+        {
+          "archivo": "Sáenz, Joselyn, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz, Joselyn, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:40:45Z"
+        },
+        {
+          "archivo": "Sáenz, Joselyn, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz, Joselyn, octubre 2026.docx",
+          "modificado": "2026-11-12T16:51:40Z"
+        },
+        {
+          "archivo": "Sáenz Núñez, setiembre  2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, setiembre  2026.docx",
+          "modificado": "2026-10-13T16:10:15Z"
+        },
+        {
+          "archivo": "Sáenz Núñez, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, agosto 2026.docx",
+          "modificado": "2026-09-09T21:17:48Z"
+        },
+        {
+          "archivo": "Sáenz Núñez, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, julio 2026.docx",
+          "modificado": "2026-08-06T23:11:32Z"
+        },
+        {
+          "archivo": "Sáenz Núñez, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, junio 2026.docx",
+          "modificado": "2026-07-02T21:12:01Z"
+        },
+        {
+          "archivo": "Sáenz Núñez, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, mayo 2026.docx",
+          "modificado": "2026-06-10T15:44:08Z"
+        }
+      ],
+      "alvaro-ramirez-bogantes": [
+        {
+          "archivo": "Ramírez, Álvaro, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez, Álvaro, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:40:26Z"
+        },
+        {
+          "archivo": "Ramírez, Álvaro, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez, Álvaro, octubre 2026.docx",
+          "modificado": "2026-11-12T16:51:20Z"
+        },
+        {
+          "archivo": "Ramírez Bogantes, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:09:57Z"
+        },
+        {
+          "archivo": "Ramírez Bogantes, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, agosto 2026.docx",
+          "modificado": "2026-09-09T21:17:26Z"
+        },
+        {
+          "archivo": "Ramírez Bogantes, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, julio 2026.docx",
+          "modificado": "2026-08-06T23:08:45Z"
+        },
+        {
+          "archivo": "Ramírez Bogantes, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, junio 2026.docx",
+          "modificado": "2026-07-02T21:11:35Z"
+        },
+        {
+          "archivo": "Ramírez Bogantes, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, mayo 2026.docx",
+          "modificado": "2026-06-10T15:43:23Z"
+        }
+      ],
+      "anna-katharina-muller-castro": [
+        {
+          "archivo": "Müller, Anna, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller, Anna, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:40:08Z"
+        },
+        {
+          "archivo": "Müller, Anna, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller, Anna, octubre 2026.docx",
+          "modificado": "2026-11-12T16:50:56Z"
+        },
+        {
+          "archivo": "Müller Castro, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller Castro, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:09:35Z"
+        },
+        {
+          "archivo": "Müller Castro, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller Castro, agosto 2026.docx",
+          "modificado": "2026-09-09T21:17:08Z"
+        },
+        {
+          "archivo": "Anna Katherina Muller Castro 07-26.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Anna Katherina Muller Castro 07-26.docx",
+          "modificado": "2026-08-11T21:56:12Z"
+        },
+        {
+          "archivo": "Anna Katharina Muller Castro 06-26.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Anna Katharina Muller Castro 06-26.docx",
+          "modificado": "2026-07-29T17:34:17Z"
+        },
+        {
+          "archivo": "Anna Katharina Müller Castro 05-26.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Anna Katharina Müller Castro 05-26.docx",
+          "modificado": "2026-06-10T15:45:23Z"
+        }
+      ],
+      "claudia-dobles-camargo": [
+        {
+          "archivo": "Dobles, Claudia, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles, Claudia, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:39:53Z"
+        },
+        {
+          "archivo": "Dobles, Claudia, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles, Claudia, octubre 2026.docx",
+          "modificado": "2026-11-12T16:50:37Z"
+        },
+        {
+          "archivo": "Dobles Camargo, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:08:57Z"
+        },
+        {
+          "archivo": "Dobles Camargo, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, agosto 2026.docx",
+          "modificado": "2026-09-09T21:16:49Z"
+        },
+        {
+          "archivo": "Dobles Camargo, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, julio 2026.docx",
+          "modificado": "2026-08-06T23:06:36Z"
+        },
+        {
+          "archivo": "Dobles Camargo, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, junio 2026.docx",
+          "modificado": "2026-07-02T21:10:56Z"
+        },
+        {
+          "archivo": "Dobles Camargo, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, mayo 2026.docx",
+          "modificado": "2026-06-10T15:40:23Z"
+        }
+      ],
+      "kattia-calvo-cruz": [
+        {
+          "archivo": "Calvo, Kattia, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo, Kattia, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:39:32Z"
+        },
+        {
+          "archivo": "Calvo, Kattia, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo, Kattia, octubre 2026.docx",
+          "modificado": "2026-11-12T16:50:14Z"
+        },
+        {
+          "archivo": "Calvo Cruz, setiembre  2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, setiembre  2026.docx",
+          "modificado": "2026-10-13T16:08:37Z"
+        },
+        {
+          "archivo": "Calvo Cruz, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, agosto 2026.docx",
+          "modificado": "2026-09-09T21:16:32Z"
+        },
+        {
+          "archivo": "Calvo Cruz, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, julio 2026.docx",
+          "modificado": "2026-08-06T23:06:16Z"
+        },
+        {
+          "archivo": "Calvo Cruz, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, junio 2026.docx",
+          "modificado": "2026-07-02T21:10:37Z"
+        },
+        {
+          "archivo": "Calvo Cruz, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, mayo 2026.docx",
+          "modificado": "2026-06-10T15:39:34Z"
+        }
+      ],
+      "osvaldo-artavia-carballo": [
+        {
+          "archivo": "Artavia, Osvaldo, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia, Osvaldo, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:39:12Z"
+        },
+        {
+          "archivo": "Artavia, Osvaldo, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia, Osvaldo, octubre 2026.docx",
+          "modificado": "2026-11-12T16:49:58Z"
+        },
+        {
+          "archivo": "Artavia Carballo, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:08:19Z"
+        },
+        {
+          "archivo": "Artavia Carballo, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, agosto 2026.docx",
+          "modificado": "2026-09-09T21:16:04Z"
+        },
+        {
+          "archivo": "Artavia Carballo, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, julio 2026.docx",
+          "modificado": "2026-08-06T23:05:40Z"
+        },
+        {
+          "archivo": "Artavia Carballo, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, junio 2026.docx",
+          "modificado": "2026-07-02T21:10:14Z"
+        },
+        {
+          "archivo": "Artavia Carballo, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, mayo 2026.docx",
+          "modificado": "2026-06-10T15:39:00Z"
+        }
+      ],
+      "iztaru-alfaro-guerrero": [
+        {
+          "archivo": "Alfaro, Iztarú, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro, Iztarú, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:38:54Z"
+        },
+        {
+          "archivo": "Alfaro, Iztarú, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro, Iztarú, octubre 2026.docx",
+          "modificado": "2026-11-12T16:49:37Z"
+        },
+        {
+          "archivo": "Alfaro Guerrero, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:07:47Z"
+        },
+        {
+          "archivo": "Alfaro Guerrero, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, agosto 2026.docx",
+          "modificado": "2026-09-09T21:15:41Z"
+        },
+        {
+          "archivo": "Alfaro Guerrero, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, julio 2026.docx",
+          "modificado": "2026-08-06T23:04:35Z"
+        },
+        {
+          "archivo": "Alfaro Guerrero, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, junio 2026.docx",
+          "modificado": "2026-07-02T21:09:49Z"
+        },
+        {
+          "archivo": "Alfaro Guerrero, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, mayo 2026.docx",
+          "modificado": "2026-06-10T15:38:35Z"
+        }
+      ],
+      "jose-maria-villalta-florez-estrada": [
+        {
+          "archivo": "Villalta Flórez-Estrada, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:37:36Z"
+        },
+        {
+          "archivo": "Villalta Fl+�rez-Estrada, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Fl+�rez-Estrada, octubre 2026.docx",
+          "modificado": "2026-11-12T16:44:34Z"
+        },
+        {
+          "archivo": "Villalta Flórez-Estrada, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:06:37Z"
+        },
+        {
+          "archivo": "Villalta Flórez-Estrada, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, agosto 2026.docx",
+          "modificado": "2026-09-09T21:14:14Z"
+        },
+        {
+          "archivo": "Villalta Fl+�rez-Estrada, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Fl+�rez-Estrada, julio 2026.docx",
+          "modificado": "2026-08-06T23:03:53Z"
+        },
+        {
+          "archivo": "Villalta Flórez-Estrada, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, mayo 2026.docx",
+          "modificado": "2026-06-10T15:31:20Z"
+        }
+      ],
+      "antonio-trejos-mazariegos": [
+        {
+          "archivo": "Trejos Mazariegos, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:37:14Z"
+        },
+        {
+          "archivo": "Trejos Mazariegos, octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, octubre 2026.docx",
+          "modificado": "2026-11-12T16:44:07Z"
+        },
+        {
+          "archivo": "Trejos Mazariegos, setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, setiembre 2026.docx",
+          "modificado": "2026-10-13T16:06:13Z"
+        },
+        {
+          "archivo": "Trejos Mazariegos, agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, agosto 2026.docx",
+          "modificado": "2026-09-09T21:11:14Z"
+        },
+        {
+          "archivo": "Trejos Mazariegos, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, julio 2026.docx",
+          "modificado": "2026-08-06T23:03:21Z"
+        },
+        {
+          "archivo": "Trejos Mazariegos, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, mayo 2026.docx",
+          "modificado": "2026-06-10T15:30:23Z"
+        }
+      ],
+      "diana-murillo-murillo": [
+        {
+          "archivo": "Murillo Marín, noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Marín, noviembre 2026.docx",
+          "modificado": "2026-12-15T16:36:54Z"
+        },
+        {
+          "archivo": "Diana Murillo Murillo, Octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Octubre 2026.docx",
+          "modificado": "2026-11-12T17:16:15Z"
+        },
+        {
+          "archivo": "Diana Murillo Murillo, Setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Setiembre 2026.docx",
+          "modificado": "2026-10-13T16:28:57Z"
+        },
+        {
+          "archivo": "Diana Murillo Murillo, Agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Agosto 2026.docx",
+          "modificado": "2026-09-09T21:33:07Z"
+        },
+        {
+          "archivo": "Diana Murillo Murillo, Julio  2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Julio  2026.docx",
+          "modificado": "2026-08-12T21:35:09Z"
+        },
+        {
+          "archivo": "Diana Murillo Murillo, Junio  2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Junio  2026.docx",
+          "modificado": "2026-07-15T17:28:57Z"
+        },
+        {
+          "archivo": "Diana Murillo Murillo, mayo 2026 - copia.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, mayo 2026 - copia.docx",
+          "modificado": "2026-06-22T20:00:03Z"
+        }
+      ],
       "eder-hernandez-ulloa": [
         {
           "archivo": "Eder Hernández Ulloa, Octubre 2026.docx",
@@ -1165,82 +2021,6 @@
           "modificado": "2026-06-10T16:20:42Z"
         }
       ],
-      "wilson-alfredo-jimenez-cordero": [
-        {
-          "archivo": "Wilson Alfredo Jimenez Cordero-octubre 2026.docx",
-          "periodo": "octubre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-octubre 2026.docx",
-          "modificado": "2026-11-12T17:21:20Z"
-        },
-        {
-          "archivo": "Wilson Alfredo Jimenez Cordero-septiembre 2026.docx",
-          "periodo": "septiembre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-septiembre 2026.docx",
-          "modificado": "2026-10-13T16:36:16Z"
-        },
-        {
-          "archivo": "Wilson Alfredo Jimenez Cordero- agosto 2026.docx",
-          "periodo": "agosto 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero- agosto 2026.docx",
-          "modificado": "2026-09-09T21:36:49Z"
-        },
-        {
-          "archivo": "Wilson Alfredo Jimenez Cordero-julio 2026.docx",
-          "periodo": "julio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jimenez Cordero-julio 2026.docx",
-          "modificado": "2026-08-12T21:44:00Z"
-        },
-        {
-          "archivo": "Wilson Alfredo Jiménez Cordero-junio 2026.docx",
-          "periodo": "junio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jiménez Cordero-junio 2026.docx",
-          "modificado": "2026-07-02T20:17:09Z"
-        },
-        {
-          "archivo": "Wilson Alfredo Jiménez Cordero-mayo 2026.docx",
-          "periodo": "mayo 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Wilson Alfredo Jiménez Cordero-mayo 2026.docx",
-          "modificado": "2026-06-10T16:20:19Z"
-        }
-      ],
-      "sigrid-segura-artavia": [
-        {
-          "archivo": "Sigrid Segura Artavia-octubre 2026.docx",
-          "periodo": "octubre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-octubre 2026.docx",
-          "modificado": "2026-11-12T17:20:19Z"
-        },
-        {
-          "archivo": "Sigrid Segura Artavia-septiembre 2026.docx",
-          "periodo": "septiembre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-septiembre 2026.docx",
-          "modificado": "2026-10-13T16:36:00Z"
-        },
-        {
-          "archivo": "Sigrid Segura Artavia-agosto 2026.docx",
-          "periodo": "agosto 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-agosto 2026.docx",
-          "modificado": "2026-09-09T21:36:29Z"
-        },
-        {
-          "archivo": "Sigrid Segura Artavia-julio 2026.docx",
-          "periodo": "julio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-julio 2026.docx",
-          "modificado": "2026-08-12T21:43:17Z"
-        },
-        {
-          "archivo": "Sigrid Segura Artavia-junio 2026.docx",
-          "periodo": "junio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-junio 2026.docx",
-          "modificado": "2026-07-02T20:16:48Z"
-        },
-        {
-          "archivo": "Sigrid Segura Artavia-mayo 2026.docx",
-          "periodo": "mayo 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sigrid Segura Artavia-mayo 2026.docx",
-          "modificado": "2026-06-10T16:20:05Z"
-        }
-      ],
       "kattia-maria-ulate-alvarado": [
         {
           "archivo": "Kattia Maria Ulate Alvarado-octubre 2026.docx",
@@ -1277,158 +2057,6 @@
           "periodo": "mayo 2026",
           "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Kattia María Ulate Alvarado-mayo 2026.docx",
           "modificado": "2026-06-10T16:19:38Z"
-        }
-      ],
-      "karen-alfaro-jimenez": [
-        {
-          "archivo": "Karen Alfaro Jimenez-octubre 2026.docx",
-          "periodo": "octubre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-octubre 2026.docx",
-          "modificado": "2026-11-12T17:19:28Z"
-        },
-        {
-          "archivo": "Karen Alfaro Jimenez-septiembre 2026.docx",
-          "periodo": "septiembre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-septiembre 2026.docx",
-          "modificado": "2026-10-13T16:35:27Z"
-        },
-        {
-          "archivo": "Karen Alfaro Jimenez-agosto 2026.docx",
-          "periodo": "agosto 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-agosto 2026.docx",
-          "modificado": "2026-09-09T21:35:56Z"
-        },
-        {
-          "archivo": "Karen Alfaro Jimenez-julio 2026.docx",
-          "periodo": "julio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jimenez-julio 2026.docx",
-          "modificado": "2026-08-12T21:42:23Z"
-        },
-        {
-          "archivo": "Karen Alfaro Jiménez-junio 2026.docx",
-          "periodo": "junio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jiménez-junio 2026.docx",
-          "modificado": "2026-07-02T20:16:08Z"
-        },
-        {
-          "archivo": "Karen Alfaro Jiménez-mayo 2026.docx",
-          "periodo": "mayo 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Karen Alfaro Jiménez-mayo 2026.docx",
-          "modificado": "2026-06-10T16:19:22Z"
-        }
-      ],
-      "grethel-maria-avila-vargas": [
-        {
-          "archivo": "Grethel Maria Avila Vargas-octubre 2026.docx",
-          "periodo": "octubre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-octubre 2026.docx",
-          "modificado": "2026-11-12T17:19:02Z"
-        },
-        {
-          "archivo": "Grethel Maria Avila Vargas-septiembre 2026.docx",
-          "periodo": "septiembre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-septiembre 2026.docx",
-          "modificado": "2026-10-13T16:35:11Z"
-        },
-        {
-          "archivo": "Grethel Maria Avila Vargas-agosto 2026.docx",
-          "periodo": "agosto 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-agosto 2026.docx",
-          "modificado": "2026-09-09T21:35:37Z"
-        },
-        {
-          "archivo": "Grethel Maria Avila Vargas-julio 2026.docx",
-          "periodo": "julio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Grethel Maria Avila Vargas-julio 2026.docx",
-          "modificado": "2026-08-12T21:41:57Z"
-        },
-        {
-          "archivo": "Gréthel Maria Ávila Vargas-junio 2026.docx",
-          "periodo": "junio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gréthel Maria Ávila Vargas-junio 2026.docx",
-          "modificado": "2026-07-02T20:15:48Z"
-        },
-        {
-          "archivo": "Gréthel Maria Ávila Vargas-mayo 2026.docx",
-          "periodo": "mayo 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gréthel Maria Ávila Vargas-mayo 2026.docx",
-          "modificado": "2026-06-10T16:18:57Z"
-        }
-      ],
-      "gerald-bogantes-rivera": [
-        {
-          "archivo": "Gerald Bogantes Rivera-octubre 2026.docx",
-          "periodo": "octubre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-octubre 2026.docx",
-          "modificado": "2026-11-12T17:18:42Z"
-        },
-        {
-          "archivo": "Gerald Bogantes Rivera-septiembre 2026.docx",
-          "periodo": "septiembre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-septiembre 2026.docx",
-          "modificado": "2026-10-13T16:34:56Z"
-        },
-        {
-          "archivo": "Gerald Bogantes Rivera-agosto 2026.docx",
-          "periodo": "agosto 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-agosto 2026.docx",
-          "modificado": "2026-09-09T21:35:20Z"
-        },
-        {
-          "archivo": "Gerald Bogantes Rivera-julio 2026.docx",
-          "periodo": "julio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-julio 2026.docx",
-          "modificado": "2026-08-12T21:41:35Z"
-        },
-        {
-          "archivo": "Gerald Bogantes Rivera-junio 2026.docx",
-          "periodo": "junio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-junio 2026.docx",
-          "modificado": "2026-07-02T20:15:27Z"
-        },
-        {
-          "archivo": "Gerald Bogantes Rivera-mayo 2026.docx",
-          "periodo": "mayo 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Gerald Bogantes Rivera-mayo 2026.docx",
-          "modificado": "2026-06-10T16:18:41Z"
-        }
-      ],
-      "fernando-obaldia-alvarez": [
-        {
-          "archivo": "Fernando Obaldia Alvarez-octubre 2026.docx",
-          "periodo": "octubre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-octubre 2026.docx",
-          "modificado": "2026-11-12T17:18:25Z"
-        },
-        {
-          "archivo": "Fernando Obaldia Alvarez-septiembre 2026.docx",
-          "periodo": "septiembre 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-septiembre 2026.docx",
-          "modificado": "2026-10-13T16:34:28Z"
-        },
-        {
-          "archivo": "Fernando Obaldia Alvarez-agosto 2026.docx",
-          "periodo": "agosto 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-agosto 2026.docx",
-          "modificado": "2026-09-09T21:35:05Z"
-        },
-        {
-          "archivo": "Fernando Obaldia Alvarez-julio 2026.docx",
-          "periodo": "julio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldia Alvarez-julio 2026.docx",
-          "modificado": "2026-08-12T21:41:13Z"
-        },
-        {
-          "archivo": "Fernando Obaldía Álvarez-junio 2026.docx",
-          "periodo": "junio 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldía Álvarez-junio 2026.docx",
-          "modificado": "2026-07-02T20:15:11Z"
-        },
-        {
-          "archivo": "Fernando Obaldía Álvarez-mayo 2026.docx",
-          "periodo": "mayo 2026",
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Fernando Obaldía Álvarez-mayo 2026.docx",
-          "modificado": "2026-06-10T16:00:32Z"
         }
       ],
       "robert-junior-barrantes-camacho": [
@@ -1499,44 +2127,6 @@
           "periodo": null,
           "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Marco Badilla Chavarria, Junio  2026.docx",
           "modificado": "2026-07-15T17:29:20Z"
-        }
-      ],
-      "diana-murillo-murillo": [
-        {
-          "archivo": "Diana Murillo Murillo, Octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Octubre 2026.docx",
-          "modificado": "2026-11-12T17:16:15Z"
-        },
-        {
-          "archivo": "Diana Murillo Murillo, Setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Setiembre 2026.docx",
-          "modificado": "2026-10-13T16:28:57Z"
-        },
-        {
-          "archivo": "Diana Murillo Murillo, Agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Agosto 2026.docx",
-          "modificado": "2026-09-09T21:33:07Z"
-        },
-        {
-          "archivo": "Diana Murillo Murillo, Julio  2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Julio  2026.docx",
-          "modificado": "2026-08-12T21:35:09Z"
-        },
-        {
-          "archivo": "Diana Murillo Murillo, Junio  2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, Junio  2026.docx",
-          "modificado": "2026-07-15T17:28:57Z"
-        },
-        {
-          "archivo": "Diana Murillo Murillo, mayo 2026 - copia.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, mayo 2026 - copia.docx",
-          "modificado": "2026-06-22T20:00:03Z"
         }
       ],
       "kristel-ward-hudson": [
@@ -2249,38 +2839,6 @@
           "modificado": "2026-06-22T20:01:29Z"
         }
       ],
-      "jose-miguel-villalobos-umana": [
-        {
-          "archivo": "José Miguel Villalobos Umaña, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, octubre 2026.docx",
-          "modificado": "2026-11-12T16:59:34Z"
-        },
-        {
-          "archivo": "José Miguel Villalobos Umaña, septiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, septiembre 2026.docx",
-          "modificado": "2026-10-13T16:12:08Z"
-        },
-        {
-          "archivo": "José Miguel Villalobos Umaña, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, agosto 2026.docx",
-          "modificado": "2026-09-09T21:22:37Z"
-        },
-        {
-          "archivo": "José Miguel Villalobos Umaña, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, julio 2026.docx",
-          "modificado": "2026-08-06T23:15:53Z"
-        },
-        {
-          "archivo": "José Miguel Villalobos Umaña, mayo 2026 - copia (3).docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/José Miguel Villalobos Umaña, mayo 2026 - copia (3).docx",
-          "modificado": "2026-06-22T20:00:53Z"
-        }
-      ],
       "esmeralda-britton-gonzalez": [
         {
           "archivo": "Esmeralda Britton González, octubre 2026.docx",
@@ -2343,444 +2901,6 @@
           "periodo": null,
           "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Edgardo Vinicio Araya Sibaja, mayo 2026.docx",
           "modificado": "2026-06-22T20:00:17Z"
-        }
-      ],
-      "rafael-vargas-brenes": [
-        {
-          "archivo": "Vargas, Rafael, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas, Rafael, octubre 2026.docx",
-          "modificado": "2026-11-12T16:52:29Z"
-        },
-        {
-          "archivo": "Vargas Brenes, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:10:55Z"
-        },
-        {
-          "archivo": "Vargas Brenes, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, agosto 2026.docx",
-          "modificado": "2026-09-09T21:18:33Z"
-        },
-        {
-          "archivo": "Vargas Brenes, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, julio 2026.docx",
-          "modificado": "2026-08-06T23:12:27Z"
-        },
-        {
-          "archivo": "Vargas Brenes, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, junio 2026.docx",
-          "modificado": "2026-07-02T21:12:42Z"
-        },
-        {
-          "archivo": "Vargas Brenes, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Vargas Brenes, mayo 2026.docx",
-          "modificado": "2026-06-10T15:44:45Z"
-        }
-      ],
-      "andrea-valverde-palavicini": [
-        {
-          "archivo": "Valverde, Andrea, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde, Andrea, octubre 2026.docx",
-          "modificado": "2026-11-12T16:52:05Z"
-        },
-        {
-          "archivo": "Valverde Palavicini, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:10:36Z"
-        },
-        {
-          "archivo": "Valverde Palavicini, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, agosto 2026.docx",
-          "modificado": "2026-09-09T21:18:05Z"
-        },
-        {
-          "archivo": "Valverde Palavicini, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, julio 2026.docx",
-          "modificado": "2026-08-06T23:12:03Z"
-        },
-        {
-          "archivo": "Valverde Palavicini, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, junio 2026.docx",
-          "modificado": "2026-07-02T21:12:19Z"
-        },
-        {
-          "archivo": "Valverde Palavicini, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Valverde Palavicini, mayo 2026.docx",
-          "modificado": "2026-06-10T15:44:25Z"
-        }
-      ],
-      "joselyn-saenz-nunez": [
-        {
-          "archivo": "Sáenz, Joselyn, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz, Joselyn, octubre 2026.docx",
-          "modificado": "2026-11-12T16:51:40Z"
-        },
-        {
-          "archivo": "Sáenz Núñez, setiembre  2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, setiembre  2026.docx",
-          "modificado": "2026-10-13T16:10:15Z"
-        },
-        {
-          "archivo": "Sáenz Núñez, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, agosto 2026.docx",
-          "modificado": "2026-09-09T21:17:48Z"
-        },
-        {
-          "archivo": "Sáenz Núñez, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, julio 2026.docx",
-          "modificado": "2026-08-06T23:11:32Z"
-        },
-        {
-          "archivo": "Sáenz Núñez, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, junio 2026.docx",
-          "modificado": "2026-07-02T21:12:01Z"
-        },
-        {
-          "archivo": "Sáenz Núñez, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Sáenz Núñez, mayo 2026.docx",
-          "modificado": "2026-06-10T15:44:08Z"
-        }
-      ],
-      "alvaro-ramirez-bogantes": [
-        {
-          "archivo": "Ramírez, Álvaro, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez, Álvaro, octubre 2026.docx",
-          "modificado": "2026-11-12T16:51:20Z"
-        },
-        {
-          "archivo": "Ramírez Bogantes, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:09:57Z"
-        },
-        {
-          "archivo": "Ramírez Bogantes, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, agosto 2026.docx",
-          "modificado": "2026-09-09T21:17:26Z"
-        },
-        {
-          "archivo": "Ramírez Bogantes, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, julio 2026.docx",
-          "modificado": "2026-08-06T23:08:45Z"
-        },
-        {
-          "archivo": "Ramírez Bogantes, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, junio 2026.docx",
-          "modificado": "2026-07-02T21:11:35Z"
-        },
-        {
-          "archivo": "Ramírez Bogantes, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Ramírez Bogantes, mayo 2026.docx",
-          "modificado": "2026-06-10T15:43:23Z"
-        }
-      ],
-      "anna-katharina-muller-castro": [
-        {
-          "archivo": "Müller, Anna, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller, Anna, octubre 2026.docx",
-          "modificado": "2026-11-12T16:50:56Z"
-        },
-        {
-          "archivo": "Müller Castro, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller Castro, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:09:35Z"
-        },
-        {
-          "archivo": "Müller Castro, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Müller Castro, agosto 2026.docx",
-          "modificado": "2026-09-09T21:17:08Z"
-        },
-        {
-          "archivo": "Anna Katherina Muller Castro 07-26.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Anna Katherina Muller Castro 07-26.docx",
-          "modificado": "2026-08-11T21:56:12Z"
-        },
-        {
-          "archivo": "Anna Katharina Muller Castro 06-26.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Anna Katharina Muller Castro 06-26.docx",
-          "modificado": "2026-07-29T17:34:17Z"
-        },
-        {
-          "archivo": "Anna Katharina Müller Castro 05-26.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Anna Katharina Müller Castro 05-26.docx",
-          "modificado": "2026-06-10T15:45:23Z"
-        }
-      ],
-      "claudia-dobles-camargo": [
-        {
-          "archivo": "Dobles, Claudia, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles, Claudia, octubre 2026.docx",
-          "modificado": "2026-11-12T16:50:37Z"
-        },
-        {
-          "archivo": "Dobles Camargo, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:08:57Z"
-        },
-        {
-          "archivo": "Dobles Camargo, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, agosto 2026.docx",
-          "modificado": "2026-09-09T21:16:49Z"
-        },
-        {
-          "archivo": "Dobles Camargo, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, julio 2026.docx",
-          "modificado": "2026-08-06T23:06:36Z"
-        },
-        {
-          "archivo": "Dobles Camargo, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, junio 2026.docx",
-          "modificado": "2026-07-02T21:10:56Z"
-        },
-        {
-          "archivo": "Dobles Camargo, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Dobles Camargo, mayo 2026.docx",
-          "modificado": "2026-06-10T15:40:23Z"
-        }
-      ],
-      "kattia-calvo-cruz": [
-        {
-          "archivo": "Calvo, Kattia, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo, Kattia, octubre 2026.docx",
-          "modificado": "2026-11-12T16:50:14Z"
-        },
-        {
-          "archivo": "Calvo Cruz, setiembre  2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, setiembre  2026.docx",
-          "modificado": "2026-10-13T16:08:37Z"
-        },
-        {
-          "archivo": "Calvo Cruz, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, agosto 2026.docx",
-          "modificado": "2026-09-09T21:16:32Z"
-        },
-        {
-          "archivo": "Calvo Cruz, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, julio 2026.docx",
-          "modificado": "2026-08-06T23:06:16Z"
-        },
-        {
-          "archivo": "Calvo Cruz, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, junio 2026.docx",
-          "modificado": "2026-07-02T21:10:37Z"
-        },
-        {
-          "archivo": "Calvo Cruz, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Calvo Cruz, mayo 2026.docx",
-          "modificado": "2026-06-10T15:39:34Z"
-        }
-      ],
-      "osvaldo-artavia-carballo": [
-        {
-          "archivo": "Artavia, Osvaldo, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia, Osvaldo, octubre 2026.docx",
-          "modificado": "2026-11-12T16:49:58Z"
-        },
-        {
-          "archivo": "Artavia Carballo, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:08:19Z"
-        },
-        {
-          "archivo": "Artavia Carballo, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, agosto 2026.docx",
-          "modificado": "2026-09-09T21:16:04Z"
-        },
-        {
-          "archivo": "Artavia Carballo, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, julio 2026.docx",
-          "modificado": "2026-08-06T23:05:40Z"
-        },
-        {
-          "archivo": "Artavia Carballo, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, junio 2026.docx",
-          "modificado": "2026-07-02T21:10:14Z"
-        },
-        {
-          "archivo": "Artavia Carballo, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Artavia Carballo, mayo 2026.docx",
-          "modificado": "2026-06-10T15:39:00Z"
-        }
-      ],
-      "iztaru-alfaro-guerrero": [
-        {
-          "archivo": "Alfaro, Iztarú, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro, Iztarú, octubre 2026.docx",
-          "modificado": "2026-11-12T16:49:37Z"
-        },
-        {
-          "archivo": "Alfaro Guerrero, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:07:47Z"
-        },
-        {
-          "archivo": "Alfaro Guerrero, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, agosto 2026.docx",
-          "modificado": "2026-09-09T21:15:41Z"
-        },
-        {
-          "archivo": "Alfaro Guerrero, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, julio 2026.docx",
-          "modificado": "2026-08-06T23:04:35Z"
-        },
-        {
-          "archivo": "Alfaro Guerrero, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, junio 2026.docx",
-          "modificado": "2026-07-02T21:09:49Z"
-        },
-        {
-          "archivo": "Alfaro Guerrero, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Alfaro Guerrero, mayo 2026.docx",
-          "modificado": "2026-06-10T15:38:35Z"
-        }
-      ],
-      "jose-maria-villalta-florez-estrada": [
-        {
-          "archivo": "Villalta Fl+�rez-Estrada, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Fl+�rez-Estrada, octubre 2026.docx",
-          "modificado": "2026-11-12T16:44:34Z"
-        },
-        {
-          "archivo": "Villalta Flórez-Estrada, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:06:37Z"
-        },
-        {
-          "archivo": "Villalta Flórez-Estrada, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, agosto 2026.docx",
-          "modificado": "2026-09-09T21:14:14Z"
-        },
-        {
-          "archivo": "Villalta Fl+�rez-Estrada, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Fl+�rez-Estrada, julio 2026.docx",
-          "modificado": "2026-08-06T23:03:53Z"
-        },
-        {
-          "archivo": "Villalta Flórez-Estrada, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Villalta Flórez-Estrada, mayo 2026.docx",
-          "modificado": "2026-06-10T15:31:20Z"
-        }
-      ],
-      "antonio-trejos-mazariegos": [
-        {
-          "archivo": "Trejos Mazariegos, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, octubre 2026.docx",
-          "modificado": "2026-11-12T16:44:07Z"
-        },
-        {
-          "archivo": "Trejos Mazariegos, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:06:13Z"
-        },
-        {
-          "archivo": "Trejos Mazariegos, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, agosto 2026.docx",
-          "modificado": "2026-09-09T21:11:14Z"
-        },
-        {
-          "archivo": "Trejos Mazariegos, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, julio 2026.docx",
-          "modificado": "2026-08-06T23:03:21Z"
-        },
-        {
-          "archivo": "Trejos Mazariegos, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Trejos Mazariegos, mayo 2026.docx",
-          "modificado": "2026-06-10T15:30:23Z"
-        }
-      ],
-      "vianey-mora-vega": [
-        {
-          "archivo": "Mora Vega, octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, octubre 2026.docx",
-          "modificado": "2026-11-12T16:43:46Z"
-        },
-        {
-          "archivo": "Mora Vega, setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, setiembre 2026.docx",
-          "modificado": "2026-10-13T16:05:47Z"
-        },
-        {
-          "archivo": "Mora Vega, agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, agosto 2026.docx",
-          "modificado": "2026-09-09T21:10:49Z"
-        },
-        {
-          "archivo": "Mora Vega, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, julio 2026.docx",
-          "modificado": "2026-08-06T23:00:39Z"
-        },
-        {
-          "archivo": "Mora Vega, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Mora Vega, mayo 2026.docx",
-          "modificado": "2026-06-10T15:29:24Z"
         }
       ]
     }
