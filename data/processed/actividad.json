@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-16T12:00:35+00:00",
+  "generado": "2026-12-17T12:00:33+00:00",
   "nota": "Solo se incluyen conjuntos que la Asamblea mantiene al día. Cada uno trae su propia fecha de última actualización, tomada de la fuente.",
   "leyes": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('res_de_leyes')/items?%24top=2000&%24orderby=Modified%20desc",
-    "total": 1639,
-    "ultima_actualizacion": "2026-12-10T19:40:19Z",
+    "total": 1642,
+    "ultima_actualizacion": "2026-12-16T21:26:10Z",
     "por_anio": {
       "2017": 7,
       "2018": 253,
@@ -15,9 +15,33 @@
       "2023": 97,
       "2024": 189,
       "2025": 214,
-      "2026": 156
+      "2026": 159
     },
     "recientes": [
+      {
+        "numero": "10998",
+        "titulo": "DESAFECTACIÓN DE USO PÚBLICO Y AUTORIZACIÓN A LA MUNICIPALIDAD DE LIBERIA PARA QUE DONE UN INMUEBLE DE SU PROPIEDAD A LA CAJA COSTARRICENSE DE SEGURO SOCIAL (CCSS), PARA LA CONSTRUCCIÓN DE LA SEDE DEL ÁREA DE SALUD DE LIBERIA",
+        "resumen": "El proyecto de ley n.° 25.808 autoriza a la Municipalidad de Liberia a donar un terreno de 13.417 m² a la CCSS para construir la sede del Área de Salud de Liberia. Además, establece que el MOPT deberá desocupar el inmueble en un plazo de tres meses.\n\nLa presente ley surge del expediente N.° 25.808.",
+        "publicada": "2026-12-16T21:26:10Z"
+      },
+      {
+        "numero": "10997",
+        "titulo": "LEY DE VIVIENDA DIGNA PARA LAS FAMILIAS DE LA CIUDADELA IMAS EN VARABLANCA, HEREDIA",
+        "resumen": "El proyecto de ley n.° 25.864 autoriza a la Municipalidad de Heredia a donar 10 lotes a familias vulnerables de Ciudadela IMAS, en Varablanca, para garantizarles seguridad jurídica sobre sus viviendas y mejorar sus condiciones habitacionales.\n\nLa presente ley surge del expediente N.° 25.864.",
+        "publicada": "2026-12-16T21:23:55Z"
+      },
+      {
+        "numero": "10992",
+        "titulo": "REFORMA DE LOS ARTÍCULOS 155 Y 155 BIS DE LA LEY 9078, LEY DE TRÁNSITO POR VÍAS PÚBLICAS TERRESTRES Y SEGURIDAD VIAL, DEL 4 DE OCTUBRE DE 2012, Y ADICIÓN DE UN INCISO O) AL ARTÍCULO 9 DE LA LEY 7088, REAJUSTE TRIBUTARIO Y RESOLUCION 18A CONSEJO ARANCELARI",
+        "resumen": "El proyecto de ley, expediente 24082, reforma la Ley de Tránsito para agilizar la disposición de vehículos no reclamados que permanecen en depósitos del Cosevi. Establece procedimientos para levantar gravámenes judiciales, prendarios y administrativos, permite la condonación de multas e impuestos asociados, y regula su remate o donación cuando no sean retirados por sus propietarios. Además, autoriza remates especiale",
+        "publicada": "2026-12-16T17:17:09Z"
+      },
+      {
+        "numero": "10993",
+        "titulo": "REFORMA DE LOS ARTÍCULOS 15 BIS, 15 TER Y 81 Y ADICIÓN DEL ARTÍCULO 15 QUINQUIES A LA LEY 7786, LEY SOBRE ESTUPEFACIENTES, SUSTANCIAS PSICOTRÓPICAS, DROGAS DE USO NO AUTORIZADO, ACTIVIDADES CONEXAS, LEGITIMACIÓN DE CAPITALES Y FINANCIAMIENTO AL TERRORISMO",
+        "resumen": "Fortalece los controles contra el lavado de dinero y el financiamiento del terrorismo, amplía la supervisión de actividades económicas y profesionales, crea nuevas obligaciones y sanciones, e incorpora reglas específicas para organizaciones sin fines de lucro.\n\nLa presente ley surge del expediente N.° 25.129.",
+        "publicada": "2026-11-20T18:03:37Z"
+      },
       {
         "numero": "10996",
         "titulo": "LEY DE PRESUPUESTO ORDINARIO Y EXTRAORDINARIO DE LA REPÚBLICA PARA EL EJERCICIO ECONÓMICO 2027",
@@ -65,12 +89,6 @@
         "titulo": "LEY PARA FORTALECER LA PREVENCIÓN Y SANCIÓN DE ACTIVIDADES ILEGÍTIMAS RELACIONADAS CON EL APODERAMIENTO ILEGAL DE COMBUSTIBLES Y DELITOS CONEXOS",
         "resumen": "El proyecto fortalece la lucha contra el robo y comercio ilegal de combustibles mediante el aumento y ampliación de sanciones penales, la regulación y control de la venta de mangueras industriales, y la creación de una unidad especializada de Recope para proteger los ductos y la infraestructura del Sistema Nacional de Combustibles. También establece mayores mecanismos de control y coordinación con las autoridades pol",
         "publicada": "2026-11-20T18:06:18Z"
-      },
-      {
-        "numero": "10993",
-        "titulo": "REFORMA DE LOS ARTÍCULOS 15 BIS, 15 TER Y 81 Y ADICIÓN DEL ARTÍCULO 15 QUINQUIES A LA LEY 7786, LEY SOBRE ESTUPEFACIENTES, SUSTANCIAS PSICOTRÓPICAS, DROGAS DE USO NO AUTORIZADO, ACTIVIDADES CONEXAS, LEGITIMACIÓN DE CAPITALES Y FINANCIAMIENTO AL TERRORISMO",
-        "resumen": "Fortalece los controles contra el lavado de dinero y el financiamiento del terrorismo, amplía la supervisión de actividades económicas y profesionales, crea nuevas obligaciones y sanciones, e incorpora reglas específicas para organizaciones sin fines de lucro.\n\nLa presente ley surge del expediente N.° 25.129.",
-        "publicada": "2026-11-20T18:03:37Z"
       },
       {
         "numero": "10983",
@@ -359,35 +377,17 @@
         "titulo": "ADICIÓN DE UN PÁRRAFO FINAL AL ARTÍCULO 32 BIS DE LA LEY 3284, CÓDIGO DE COMERCIO, DEL 30 DE ABRIL DE 1964",
         "resumen": "La reforma establece que al ejercer el derecho de receso o separación y depositar las acciones, la persona pierde de forma definitiva su condición de socio, sin posibilidad de recuperarla posteriormente.\n\nLa presente ley surge del expediente N.° 23.472.",
         "publicada": "2026-04-09T19:47:15Z"
-      },
-      {
-        "numero": "10900",
-        "titulo": "REFORMA DEL INCISO 2) DEL ARTÍCULO 57 BIS DE LA LEY N.º 4573, CÓDIGO PENAL, DEL 4 DE MAYO DE 1970, Y DEL INCISO J) DEL ARTÍCULO 244 DE LA LEY N.º 7594, CÓDIGO PROCESAL PENAL, DEL 10 DE ABRIL DE 1996; LEY PARA ELIMINAR EL BENEFICIO DE BRAZALETE ELECTRÓNICO",
-        "resumen": "El texto reforma el Código Penal y el Código Procesal Penal para limitar el uso del arresto domiciliario y la localización permanente con monitoreo electrónico como sanción o medida cautelar. Se prohíbe su aplicación en casos de delincuencia organizada, delitos sexuales contra personas menores de edad, delitos cometidos con armas y delitos regulados por la Ley 7786 sobre drogas y legitimación de capitales. Además, se",
-        "publicada": "2026-04-09T19:42:15Z"
-      },
-      {
-        "numero": "10896",
-        "titulo": "REFORMA DEL ARTÍCULO 24 DE LA LEY 8261, LEY GENERAL DE LA PERSONA JOVEN, DE 2 DE MAYO DE 2002, PARA GARANTIZAR LA EXISTENCIA Y EL FUNCIONAMIENTO DE LOS COMITÉS DE LA PERSONA JOVEN",
-        "resumen": "La reforma al artículo 24 de la Ley de la Persona Joven fija que los comités juveniles se conformen en octubre-noviembre de años pares e inicien en enero del año impar, con opción de convocatoria extraordinaria en diciembre-enero si hay fuerza mayor.\n\nLa presente ley surge del expediente N.° 23.594.",
-        "publicada": "2026-03-28T17:54:27Z"
-      },
-      {
-        "numero": "10927",
-        "titulo": "IMPUESTOS DE PATENTES MUNICIPALES DEL CANTÓN DE MORA",
-        "resumen": "Se establece en Mora el pago obligatorio de patente para toda actividad lucrativa, con licencia municipal y fiscalización de la Municipalidad.\nLa presente ley surge del expediente N.° 24.491.",
-        "publicada": "2026-04-22T17:14:21Z"
       }
     ]
   },
   "mociones": {
     "_fuente": "https://www.asamblea.go.cr/glcp/_api/web/lists/getbytitle('mociones_total')/items?%24top=5000&%24orderby=Id%20desc",
-    "total": 28192,
-    "nota_alcance": "Agregados calculados sobre las 28192 mociones que devuelve la lista completa, no sobre una muestra.",
-    "ultima_actualizacion": "2026-12-16T02:05:22Z",
+    "total": 28198,
+    "nota_alcance": "Agregados calculados sobre las 28198 mociones que devuelve la lista completa, no sobre una muestra.",
+    "ultima_actualizacion": "2026-12-16T17:06:05Z",
     "por_resultado": {
-      "Rechazada": 23878,
-      "Aprobada": 3716,
+      "Rechazada": 23880,
+      "Aprobada": 3720,
       "Retirada": 400,
       "Pendiente": 196,
       "Revisión": 2
@@ -397,10 +397,58 @@
       "2023": 3827,
       "2024": 4729,
       "2025": 9086,
-      "2026": 7300
+      "2026": 7306
     },
-    "expedientes_distintos": 1298,
+    "expedientes_distintos": 1299,
     "recientes": [
+      {
+        "numero": null,
+        "expediente": "25865",
+        "resultado": "Rechazada",
+        "asunto": "Ley de interpretación auténtica del artículo 19 de la Ley N.º 7044, Ley de Creación de la Escuela de Agricultura de la Región Tropical Húmeda (EARTH), de 29 de setiembre de 1986, reformado por la Ley N.º 8120, de 3 de agosto de 2001",
+        "tramite": null,
+        "fecha": "2026-12-16T17:05:43Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25865",
+        "resultado": "Aprobada",
+        "asunto": "Ley de interpretación auténtica del artículo 19 de la Ley N.º 7044, Ley de Creación de la Escuela de Agricultura de la Región Tropical Húmeda (EARTH), de 29 de setiembre de 1986, reformado por la Ley N.º 8120, de 3 de agosto de 2001",
+        "tramite": null,
+        "fecha": "2026-12-16T17:05:05Z"
+      },
+      {
+        "numero": null,
+        "expediente": "25865",
+        "resultado": "Aprobada",
+        "asunto": "Ley de interpretación auténtica del artículo 19 de la Ley N.º 7044, Ley de Creación de la Escuela de Agricultura de la Región Tropical Húmeda (EARTH), de 29 de setiembre de 1986, reformado por la Ley N.º 8120, de 3 de agosto de 2001",
+        "tramite": null,
+        "fecha": "2026-12-16T17:04:07Z"
+      },
+      {
+        "numero": "137-I-003",
+        "expediente": "25729",
+        "resultado": "Rechazada",
+        "asunto": "Segundo protocolo al Acuerdo entre el Gobierno de la República de Costa Rica y el Gobierno de los Estados Unidos de América sobre la cooperación para suprimir el tráfico ilícito",
+        "tramite": "I día",
+        "fecha": "2026-12-16T17:02:30Z"
+      },
+      {
+        "numero": "137-I-002",
+        "expediente": "25729",
+        "resultado": "Aprobada",
+        "asunto": "Segundo protocolo al Acuerdo entre el Gobierno de la República de Costa Rica y el Gobierno de los Estados Unidos de América sobre la cooperación para suprimir el tráfico ilícito",
+        "tramite": "I día",
+        "fecha": "2026-12-16T17:02:04Z"
+      },
+      {
+        "numero": "137-I-001",
+        "expediente": "25729",
+        "resultado": "Aprobada",
+        "asunto": "Segundo protocolo al Acuerdo entre el Gobierno de la República de Costa Rica y el Gobierno de los Estados Unidos de América sobre la cooperación para suprimir el tráfico ilícito",
+        "tramite": "I día",
+        "fecha": "2026-12-16T17:01:35Z"
+      },
       {
         "numero": "Moción N.° 09",
         "expediente": "25667",
@@ -672,61 +720,13 @@
         "asunto": "Reforma al artículo 29 de la Ley de Penalización de la Violencia contra las Mujeres (N.° 8589)",
         "tramite": null,
         "fecha": "2026-12-10T15:57:52Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25753",
-        "resultado": "Aprobada",
-        "asunto": "Reforma al artículo 29 de la Ley de Penalización de la Violencia contra las Mujeres (N.° 8589)",
-        "tramite": null,
-        "fecha": "2026-12-10T15:57:16Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25004",
-        "resultado": "Aprobada",
-        "asunto": "Informe de Mayoría",
-        "tramite": "124",
-        "fecha": "2026-12-10T03:05:49Z"
-      },
-      {
-        "numero": "0003",
-        "expediente": "25722",
-        "resultado": "Rechazada",
-        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
-        "tramite": null,
-        "fecha": "2026-12-09T22:12:43Z"
-      },
-      {
-        "numero": "0002",
-        "expediente": "25722",
-        "resultado": "Rechazada",
-        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
-        "tramite": null,
-        "fecha": "2026-12-09T22:12:30Z"
-      },
-      {
-        "numero": "0001",
-        "expediente": "25722",
-        "resultado": "Rechazada",
-        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
-        "tramite": null,
-        "fecha": "2026-12-09T22:12:09Z"
-      },
-      {
-        "numero": null,
-        "expediente": "25722",
-        "resultado": "Aprobada",
-        "asunto": "REFORMA A LA LEY ORGÁNICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA, LEY N.V428 DE 04 DE NOVIEMBRE DE 1994 Y SUS REFORMAS, Y A LA LEY GENERAL DE CONTROL INTERNO, LEY N ° 8292 DE 31 DE JULIO DE 2002 Y SUS REFORMAS PARA ACLARAR LAS NORMAS COMPETENCIALES Y O",
-        "tramite": null,
-        "fecha": "2026-12-09T22:11:50Z"
       }
     ]
   },
   "intervenciones": {
     "_fuente": "https://www.asamblea.go.cr/Diputados/_api/web/lists/getbytitle('intervenciones_2026_2030')/items?%24top=5000&%24select=Id%2CDiputadoId%2CFileLeafRef%2CFileRef%2CModified%2CCreated&%24orderby=Modified%20desc",
-    "total": 347,
-    "ultima_actualizacion": "2026-12-15T16:48:16Z",
+    "total": 350,
+    "ultima_actualizacion": "2026-12-16T17:39:37Z",
     "diputaciones_con_registro": 56,
     "sin_registro": [
       "juan-manuel-quesada-espinoza"
@@ -739,6 +739,108 @@
       "archivo sin diputacion conocida: Hernández Ulloa, mayo 2026.docx"
     ],
     "por_diputacion": {
+      "eder-hernandez-ulloa": [
+        {
+          "archivo": "Eder Hernández Ulloa, Noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Eder Hernández Ulloa, Noviembre 2026.docx",
+          "modificado": "2026-12-16T17:39:37Z"
+        },
+        {
+          "archivo": "Eder Hernández Ulloa, Octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Eder Hernández Ulloa, Octubre 2026.docx",
+          "modificado": "2026-12-15T00:07:31Z"
+        }
+      ],
+      "cindy-murillo-artavia": [
+        {
+          "archivo": "Cindy Murillo Artavia, Noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Noviembre 2026.docx",
+          "modificado": "2026-12-16T14:03:17Z"
+        },
+        {
+          "archivo": "Cindy Murillo Artavia, Octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Octubre 2026.docx",
+          "modificado": "2026-11-24T17:37:28Z"
+        },
+        {
+          "archivo": "Cindy Murillo Artavia, Setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Setiembre 2026.docx",
+          "modificado": "2026-10-14T17:30:28Z"
+        },
+        {
+          "archivo": "Cindy Murillo Artavia, Agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Agosto 2026.docx",
+          "modificado": "2026-10-14T13:58:13Z"
+        },
+        {
+          "archivo": "Murillo Artavia, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Artavia, julio 2026.docx",
+          "modificado": "2026-08-12T21:39:19Z"
+        },
+        {
+          "archivo": "Murillo Artavia, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Artavia, junio 2026.docx",
+          "modificado": "2026-07-15T17:31:19Z"
+        },
+        {
+          "archivo": "Murillo Artavia, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Artavia, mayo 2026.docx",
+          "modificado": "2026-06-10T15:59:16Z"
+        }
+      ],
+      "cindy-maria-blanco-gonzalez": [
+        {
+          "archivo": "Cindy Blanco González, Noviembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Noviembre 2026.docx",
+          "modificado": "2026-12-16T14:03:01Z"
+        },
+        {
+          "archivo": "Cindy Blanco González, Octubre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Octubre 2026.docx",
+          "modificado": "2026-11-24T16:53:58Z"
+        },
+        {
+          "archivo": "Cindy Blanco González, Setiembre 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Setiembre 2026.docx",
+          "modificado": "2026-10-14T14:37:44Z"
+        },
+        {
+          "archivo": "Cindy Blanco González, Agosto 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Agosto 2026.docx",
+          "modificado": "2026-09-23T17:42:09Z"
+        },
+        {
+          "archivo": "Blanco González, julio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Blanco González, julio 2026.docx",
+          "modificado": "2026-08-12T21:37:12Z"
+        },
+        {
+          "archivo": "Blanco González, junio 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Blanco González, junio 2026.docx",
+          "modificado": "2026-07-15T17:30:05Z"
+        },
+        {
+          "archivo": "Blanco González, mayo 2026.docx",
+          "periodo": null,
+          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Blanco González, mayo 2026.docx",
+          "modificado": "2026-06-10T15:57:39Z"
+        }
+      ],
       "wilson-alfredo-jimenez-cordero": [
         {
           "archivo": "Wilson Alfredo Jimenez Cordero-noviembre 2026.docx",
@@ -1593,90 +1695,6 @@
           "periodo": null,
           "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Diana Murillo Murillo, mayo 2026 - copia.docx",
           "modificado": "2026-06-22T20:00:03Z"
-        }
-      ],
-      "eder-hernandez-ulloa": [
-        {
-          "archivo": "Eder Hernández Ulloa, Octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Eder Hernández Ulloa, Octubre 2026.docx",
-          "modificado": "2026-12-15T00:07:31Z"
-        }
-      ],
-      "cindy-murillo-artavia": [
-        {
-          "archivo": "Cindy Murillo Artavia, Octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Octubre 2026.docx",
-          "modificado": "2026-11-24T17:37:28Z"
-        },
-        {
-          "archivo": "Cindy Murillo Artavia, Setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Setiembre 2026.docx",
-          "modificado": "2026-10-14T17:30:28Z"
-        },
-        {
-          "archivo": "Cindy Murillo Artavia, Agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Murillo Artavia, Agosto 2026.docx",
-          "modificado": "2026-10-14T13:58:13Z"
-        },
-        {
-          "archivo": "Murillo Artavia, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Artavia, julio 2026.docx",
-          "modificado": "2026-08-12T21:39:19Z"
-        },
-        {
-          "archivo": "Murillo Artavia, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Artavia, junio 2026.docx",
-          "modificado": "2026-07-15T17:31:19Z"
-        },
-        {
-          "archivo": "Murillo Artavia, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Murillo Artavia, mayo 2026.docx",
-          "modificado": "2026-06-10T15:59:16Z"
-        }
-      ],
-      "cindy-maria-blanco-gonzalez": [
-        {
-          "archivo": "Cindy Blanco González, Octubre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Octubre 2026.docx",
-          "modificado": "2026-11-24T16:53:58Z"
-        },
-        {
-          "archivo": "Cindy Blanco González, Setiembre 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Setiembre 2026.docx",
-          "modificado": "2026-10-14T14:37:44Z"
-        },
-        {
-          "archivo": "Cindy Blanco González, Agosto 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Cindy Blanco González, Agosto 2026.docx",
-          "modificado": "2026-09-23T17:42:09Z"
-        },
-        {
-          "archivo": "Blanco González, julio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Blanco González, julio 2026.docx",
-          "modificado": "2026-08-12T21:37:12Z"
-        },
-        {
-          "archivo": "Blanco González, junio 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Blanco González, junio 2026.docx",
-          "modificado": "2026-07-15T17:30:05Z"
-        },
-        {
-          "archivo": "Blanco González, mayo 2026.docx",
-          "periodo": null,
-          "url": "https://www.asamblea.go.cr/Diputados/intervenciones_2026_2030/Blanco González, mayo 2026.docx",
-          "modificado": "2026-06-10T15:57:39Z"
         }
       ],
       "daniel-siezar-cardenas": [
