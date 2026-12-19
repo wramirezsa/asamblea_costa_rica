@@ -1,6 +1,6 @@
 {
  "_fuente": "https://www.asamblea.go.cr/pa/datosabiertos/SitePages/Inicio.aspx",
- "_extraido": "2026-12-18T12:00:35+00:00",
+ "_extraido": "2026-12-19T12:00:38+00:00",
  "periodo_desde": "2026-05",
  "vehiculos": {
   "2026-05": {
@@ -116,7 +116,7 @@
   },
   "2026-11": {
    "_fuente": "https://www.asamblea.go.cr/pa/datosabiertos/Documentos%20compartidos/GastosViajes/2026-11-Viajes_Institucionales.xlsx",
-   "publicado": "2026-12-09",
+   "publicado": "2026-12-18",
    "filas_de_diputaciones": 1,
    "filas_de_funcionarios": 3,
    "notas": []
@@ -2686,7 +2686,7 @@
     }
    ]
   },
-  "jose-miguel-villalobos-umana": {
+  "iztaru-alfaro-guerrero": {
    "vehiculos": [],
    "viajes": [
     {
@@ -2694,18 +2694,18 @@
      "meses": [
       "2026-11"
      ],
-     "destino": "Panamá",
-     "ida": "2026-11-24",
-     "regreso": "2026-11-27",
+     "destino": "República Popular China",
+     "ida": "2026-11-30",
+     "regreso": "2026-12-18",
      "fechas_venian_como": null,
-     "motivo": "Participación en la Reunión Regional sobre la Convención de las Naciones Unidas contra la Ciberdelincuencia, organizada por la Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC).",
+     "motivo": "Participación en el “Seminario de Administración Pública para Países de Centroamérica”",
      "viaticos": {
-      "costeados_por": "Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC),",
+      "costeados_por": "Centro de Capacitación Internacional y de Hong Kong y Macao de la Academia Nacional de Gobernanza.",
       "monto": null,
       "texto": "No aplica"
      },
      "pasajes_aereos": {
-      "costeados_por": "Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC),",
+      "costeados_por": "Centro de Capacitación Internacional y de Hong Kong y Macao de la Academia Nacional de Gobernanza.",
       "monto": null,
       "texto": "No aplica"
      },
