@@ -1400,3 +1400,41 @@ apellidos son los de Esmeralda Britton González, pero el nombre de pila es
 otro y ninguna fuente oficial los vincula. Quedó en la lista `rechazadas` de
 la tabla: el ETL ya no la reporta como pendiente, y se reconsidera solo con
 un dato oficial nuevo.
+
+## ADR-033 — El SIL+ también se cerró al exterior: todo se extrae desde Costa Rica
+
+**2026-12-21**
+
+**Qué pasó.** Desde el 11 de diciembre la corrida diaria de la nube falló
+todos los días (11 seguidas): el paso de actas reintentaba unos 6 minutos y
+terminaba con `FuenteError`. Las actas del sitio quedaron congeladas en la
+extracción del 10 de diciembre (sesiones hasta el 8). Padrón, gasto y
+vehículos sí siguieron al día, porque los extrae la computadora en el país.
+
+**Diagnóstico (verificado el 2026-12-21).**
+- Desde Costa Rica, la misma corrida (`--fuentes sil`) terminó bien en 48 s
+  y trajo actas hasta el 16 de diciembre.
+- El certificado del SIL+ y el intermedio guardado (ADR-024) siguen
+  válidos: no era TLS.
+- Desde servidores de chequeo en Estados Unidos, Portugal, Turquía, Irán y
+  Rusia, una conexión TCP al puerto 443 de `produccion.asamblea.go.cr` se
+  queda colgada, igual que a `www.asamblea.go.cr`; a `github.com`, desde
+  los mismos servicios, responde. **La Asamblea aplicó al SIL+ el mismo
+  bloqueo geográfico que ya tenía el SharePoint.**
+
+**Decisión.**
+- La tarea programada de la computadora en el país corre
+  `--fuentes todas --completo --subir`: actas incluidas. Sus commits pasan a
+  llamarse «Datos (Costa Rica):»; los viejos «Datos (SharePoint):» se siguen
+  reconociendo como propios.
+- `.github/workflows/actualizar.yml` ya no tiene cron: solo publica con cada
+  push. Su job de extracción queda para lanzarlo a mano si el SIL+ vuelve a
+  responder al exterior. Así se acaban los correos de falla diarios.
+- `--forzar` permite una corrida manual el mismo día en que la tarea ya
+  subió los datos.
+- **Consecuencia:** el sitio depende por completo de esa computadora. Si no
+  corre, todo queda con la fecha de su última extracción, visible en la
+  cabecera. El aviso «requiere atención» que la nube abría como issue ahora
+  vive solo en la bitácora local (`data/bitacora/`).
+- La alternativa gratuita de un Worker de Cloudflare ya se había descartado
+  (ADR-024: corre fuera del país). Un servidor en Costa Rica no es gratis.

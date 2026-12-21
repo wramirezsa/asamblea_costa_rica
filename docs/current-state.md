@@ -2,7 +2,7 @@
 
 > Actualizar al cerrar cada sesión. Es lo primero que se relee al retomar.
 
-**Última actualización:** 2026-10-14
+**Última actualización:** 2026-12-21
 
 ## Objetivo actual
 
@@ -13,6 +13,8 @@ verificable.
 ## Estado
 
 **Funcionando de punta a punta, en local y en la nube.** ETL → datos → sitio.
+**Desde el 2026-12-21 (ADR-033), todo se extrae desde la computadora en Costa
+Rica**: el SIL+ también bloqueó el exterior. La nube solo publica.
 En producción, GitHub Actions actualiza `data/` y publica el sitio cada día
 (ADR-024).
 

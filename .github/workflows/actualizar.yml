@@ -1,26 +1,23 @@
-# Actualiza los datos desde las fuentes oficiales y publica el sitio (ADR-024).
+# Publica el sitio en GitHub Pages (ADR-024, ADR-033).
 #
-# - Todos los dias a las 06:17 de Costa Rica corre etl/actualizar.py con
-#   --fuentes sil (actas del Plenario), guarda en el repositorio lo que cambio
-#   en data/ y publica el sitio en GitHub Pages.
-# - Solo el SIL+: www.asamblea.go.cr (el SharePoint: padron, actividad,
-#   gasto) no acepta conexiones desde fuera de Costa Rica. Esa parte la corre
-#   una computadora en el pais con --fuentes sharepoint y la sube; el push la
-#   publica. Si se queda vieja mas de 7 dias, la revision lo avisa.
+# - Desde el 2026-12-10 ni el SIL+ (actas) ni el SharePoint (padron,
+#   actividad, gasto) aceptan conexiones desde fuera de Costa Rica: los
+#   servidores de GitHub ya no pueden extraer nada. Todo lo extrae una
+#   computadora en el pais (etl/actualizar.py --fuentes todas --subir) y lo
+#   sube; ese push dispara esta publicacion.
 # - Con cada push a main que toque el sitio o los datos, solo publica: no le
 #   pide nada a la Asamblea.
-# - Si un paso del ETL falla (codigo 1) no se guarda ni se publica nada: el
-#   sitio sigue con el ultimo dato bueno, con su fecha. La corrida queda en
-#   rojo y GitHub avisa por correo.
-# - Si termina con avisos (codigo 2) se guarda y se publica igual, porque lo
-#   no publicable ya quedo fuera, y se abre o actualiza un issue
-#   "requiere atencion". La primera corrida sin avisos lo cierra.
+# - La extraccion en la nube (job «actualizar», --fuentes sil) ya no corre
+#   sola. Queda para lanzarla a mano (workflow_dispatch) si la Asamblea
+#   vuelve a abrir el SIL+ al exterior. Si un paso falla (codigo 1) no se
+#   guarda ni se publica nada; con avisos (codigo 2) se guarda, se publica y
+#   se abre un issue «requiere atencion».
 
 name: Actualizar y publicar
 
 on:
-  schedule:
-    - cron: "17 12 * * *"  # 12:17 UTC = 06:17 en Costa Rica
+  # Sin cron: desde el 2026-12-10 el SIL+ no responde desde fuera de Costa
+  # Rica y la corrida diaria fallaba siempre (ADR-033).
   workflow_dispatch:
   push:
     branches: [main]
@@ -47,7 +44,7 @@ env:
 
 jobs:
   actualizar:
-    if: github.event_name != 'push'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:

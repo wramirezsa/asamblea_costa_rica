@@ -71,7 +71,10 @@ VIGENCIA_DIAS = 7
 
 # --subir: lo que escribe el ETL y con que marca se reconocen sus commits.
 RUTAS_DATOS = ["data/raw", "data/processed", "data/assets"]
-PREFIJO_COMMIT = "Datos (SharePoint):"
+# Desde 2026-12 la computadora en Costa Rica sube todo, actas incluidas
+# (ADR-033). Los commits viejos «Datos (SharePoint):» tambien son suyos.
+PREFIJO_COMMIT = "Datos (Costa Rica):"
+PREFIJOS_PROPIOS = (PREFIJO_COMMIT, "Datos (SharePoint):")
 
 
 def pasos(completo: bool, fuentes: str) -> list[list[str]]:
@@ -235,7 +238,7 @@ def preparar_subida(registro) -> list[str]:
     if r.returncode != 0:
         return _fallo_git(registro, "fetch", r)
     ajenos = [m for m in git("log", "--format=%s", "origin/main..HEAD").stdout.splitlines()
-              if not m.startswith(PREFIJO_COMMIT)]
+              if not m.startswith(PREFIJOS_PROPIOS)]
     if ajenos:
         return [f"No se subieron los datos: hay {len(ajenos)} commit(s) locales sin subir "
                 f"que no son de datos («{ajenos[0][:60]}»). Subirlos o descartarlos a mano."]
@@ -280,6 +283,8 @@ def main() -> int:
                     help="tambien fotos, banderas y colores (cambian muy poco)")
     ap.add_argument("--fuentes", choices=("todas", "sil", "sharepoint"), default="todas",
                     help="que fuentes consultar (la nube solo alcanza el SIL+)")
+    ap.add_argument("--forzar", action="store_true",
+                    help="con --subir, extrae aunque hoy ya se hayan subido los datos")
     ap.add_argument("--subir", action="store_true",
                     help="al terminar bien, commit y push de lo extraido a main (la "
                          "computadora en Costa Rica; ADR-024)")
@@ -298,7 +303,7 @@ def main() -> int:
                 # No se extrae nada: quedarian cambios locales sin poder subir.
                 print("\n  REQUIERE ATENCION:\n      - " + "\n      - ".join(problemas))
                 return 2
-            if args.fuentes == "sharepoint" and ya_subido_hoy():
+            if args.fuentes != "sil" and not args.forzar and ya_subido_hoy():
                 registro.write("Los datos de hoy ya se subieron en una corrida anterior: nada que hacer.\n")
                 print("  Los datos de hoy ya se subieron: nada que hacer.")
                 return 0

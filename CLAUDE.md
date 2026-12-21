@@ -106,14 +106,15 @@ edita a mano.
 Todo lo anterior corre en un solo paso con `python etl/actualizar.py`, que
 se puede programar a diario (ver `docs/test-playbook.md`).
 
-En producción, `.github/workflows/actualizar.yml` corre cada día
-`etl/actualizar.py --fuentes sil` (actas), guarda `data/` en el repo y
-publica el sitio en GitHub Pages (ADR-024). **`www.asamblea.go.cr` no
-responde desde fuera de Costa Rica**: el padrón, la actividad y el gasto
-(`--fuentes sharepoint`) solo se pueden extraer desde una computadora en el
-país: la tarea programada de Windows lo corre con `--subir` en una copia
-dedicada (`%USERPROFILE%\AsambleaAbierta\repo`) y el push publica. Antes de
-trabajar en local, `git pull`: llegan commits de datos a diario.
+En producción, **ni `www.asamblea.go.cr` ni el SIL+ responden desde fuera
+de Costa Rica** (el SIL+ desde el 2026-12-10, ADR-033). Todo se extrae
+desde una computadora en el país: la tarea programada de Windows corre
+`etl/actualizar.py --fuentes todas --completo --subir` a las 06:00, 12:00 y
+18:00 en una copia dedicada (`%USERPROFILE%\AsambleaAbierta\repo`), y su
+push dispara `.github/workflows/actualizar.yml`, que solo publica en GitHub
+Pages (ADR-024). La nube ya no extrae sola: su job «actualizar» queda para
+lanzarlo a mano si el SIL+ vuelve a abrirse. Antes de trabajar en local,
+`git pull`: llegan commits de datos a diario.
 
 Antes de dar una tarea por terminada, ver `docs/test-playbook.md`.
 
