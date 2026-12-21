@@ -1738,5 +1738,65 @@
   "Hora_Final": "17:00",
   "Nombre_Tipo": "ORDINARIA",
   "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050835",
+  "Id_Sesion": 55867,
+  "Id_Orden_Dia": 1032467,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 108,
+  "Fecha_Sesion": "10/12/2026 00:00:00",
+  "Hora_Inicial": "14:45",
+  "Hora_Final": "18:00",
+  "Nombre_Tipo": "ORDINARIA",
+  "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050890",
+  "Id_Sesion": 55922,
+  "Id_Orden_Dia": 1032479,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 109,
+  "Fecha_Sesion": "14/12/2026 00:00:00",
+  "Hora_Inicial": "14:45",
+  "Hora_Final": "18:00",
+  "Nombre_Tipo": "ORDINARIA",
+  "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050891",
+  "Id_Sesion": 55923,
+  "Id_Orden_Dia": 1032486,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 110,
+  "Fecha_Sesion": "15/12/2026 00:00:00",
+  "Hora_Inicial": "14:45",
+  "Hora_Final": "18:00",
+  "Nombre_Tipo": "ORDINARIA",
+  "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050892",
+  "Id_Sesion": 55924,
+  "Id_Orden_Dia": 1032489,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 111,
+  "Fecha_Sesion": "16/12/2026 00:00:00",
+  "Hora_Inicial": "14:45",
+  "Hora_Final": "17:00",
+  "Nombre_Tipo": "ORDINARIA",
+  "Nombre_Corto": "PLENARIO"
+ },
+ {
+  "IdSESION": "50000000000050893",
+  "Id_Sesion": 55925,
+  "Id_Orden_Dia": 1032500,
+  "Legislatura": "2026-2027",
+  "Numero_Sesion_1": 112,
+  "Fecha_Sesion": "17/12/2026 00:00:00",
+  "Hora_Inicial": "9:15",
+  "Hora_Final": "12:00",
+  "Nombre_Tipo": "EXTRAORDINARIA",
+  "Nombre_Corto": "PLENARIO"
  }
 ]
